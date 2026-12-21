@@ -1,0 +1,251 @@
+media:
+  input: assets/uploads
+  output: assets/uploads
+
+content:
+  - name: portfolio
+    label: Portfolio & CV (Agatka Blandzi)
+    type: file
+    path: data/portfolio.json
+    fields:
+      - name: profile
+        label: Nagłówek i strona główna (Hero)
+        type: object
+        fields:
+          - name: name
+            label: Imię i nazwisko
+            type: string
+            required: true
+          - name: monogram
+            label: Monogram (np. AB)
+            type: string
+          - name: tagline_pl
+            label: Podtytuł (PL)
+            type: string
+          - name: tagline_en
+            label: Podtytuł (EN)
+            type: string
+          - name: location_pl
+            label: Miasto / Baza (PL)
+            type: string
+          - name: location_en
+            label: Miasto / Baza (EN)
+            type: string
+          - name: hero_image
+            label: Zdjęcie główne (Hero)
+            type: image
+          - name: hero_caption_pl
+            label: Podpis pod zdjęciem (PL)
+            type: string
+          - name: hero_caption_en
+            label: Podpis pod zdjęciem (EN)
+            type: string
+          - name: statement_pl
+            label: Krótkie hasło / cytat (PL)
+            type: string
+          - name: statement_en
+            label: Krótkie hasło / cytat (EN)
+            type: string
+          - name: showreel_youtube
+            label: Link do głównego wideo / Showreel (YouTube)
+            type: string
+          - name: showreel_label_pl
+            label: Napis na przycisku wideo (PL)
+            type: string
+          - name: showreel_label_en
+            label: Napis na przycisku wideo (EN)
+            type: string
+
+      - name: projects
+        label: Projekty / Wybrane prace
+        type: object
+        list: true
+        collapsible:
+          collapsed: true
+          summary: "{year} — {title}"
+        fields:
+          - name: id
+            label: ID projektu (bez spacji, np. koncert-2026)
+            type: string
+            required: true
+          - name: featured
+            label: Wyróżniony
+            type: boolean
+          - name: year
+            label: Rok / Sezony (np. 2025)
+            type: string
+            required: true
+          - name: category
+            label: Kategoria
+            type: select
+            options:
+              values:
+                - value: stage
+                  label: Scena & Koncerty
+                - value: original
+                  label: Autorskie & Wideo
+                - value: training
+                  label: Formacje & Studia
+          - name: title
+            label: Tytuł projektu
+            type: string
+            required: true
+          - name: subtitle_pl
+            label: Podtytuł (PL)
+            type: string
+          - name: subtitle_en
+            label: Podtytuł (EN)
+            type: string
+          - name: role_pl
+            label: Rola (PL, np. Tancerka / Choreografia)
+            type: string
+          - name: role_en
+            label: Rola (EN, np. Dancer / Choreography)
+            type: string
+          - name: context_pl
+            label: Miejsce / Kontekst (PL)
+            type: string
+          - name: context_en
+            label: Miejsce / Kontekst (EN)
+            type: string
+          - name: description_pl
+            label: Opis (PL)
+            type: text
+          - name: description_en
+            label: Opis (EN)
+            type: text
+          - name: credits_pl
+            label: Creditsy / Dodatkowe info (PL)
+            type: string
+          - name: credits_en
+            label: Creditsy / Dodatkowe info (EN)
+            type: string
+          - name: image
+            label: Zdjęcie projektu
+            type: image
+          - name: youtube_url
+            label: Link do YouTube (opcjonalnie)
+            type: string
+          - name: external_url
+            label: Link zewnętrzny (np. Instagram / artykuł, opcjonalnie)
+            type: string
+
+      - name: about
+        label: O mnie i Dane Castingowe
+        type: object
+        fields:
+          - name: portrait_image
+            label: Zdjęcie portretowe w sekcji O mnie
+            type: image
+          - name: lead_pl
+            label: Wstęp / Akapit główny (PL)
+            type: text
+          - name: lead_en
+            label: Wstęp / Akapit główny (EN)
+            type: text
+          - name: body_pl
+            label: Pełny opis / Bio (PL)
+            type: text
+          - name: body_en
+            label: Pełny opis / Bio (EN)
+            type: text
+          - name: casting_facts
+            label: Fakty castingowe (Języki, Prawo jazdy, Szkoła muzyczna)
+            type: object
+            list: true
+            collapsible:
+              collapsed: true
+              summary: "{label_pl}"
+            fields:
+              - name: label_pl
+                label: Etykieta (PL)
+                type: string
+              - name: label_en
+                label: Etykieta (EN)
+                type: string
+              - name: value_pl
+                label: Wartość (PL)
+                type: string
+              - name: value_en
+                label: Wartość (EN)
+                type: string
+
+      - name: skills
+        label: Kluczowe atuty i umiejętności (4 kafelki)
+        type: object
+        list: true
+        collapsible:
+          collapsed: true
+          summary: "{title_pl}"
+        fields:
+          - name: title_pl
+            label: Tytuł (PL)
+            type: string
+          - name: title_en
+            label: Tytuł (EN)
+            type: string
+          - name: detail_pl
+            label: Opis (PL)
+            type: text
+          - name: detail_en
+            label: Opis (EN)
+            type: text
+
+      - name: collaborations
+        label: Lista współprac (Artyści / Studia / Sceny)
+        type: object
+        fields:
+          - name: artists_pl
+            label: Artyści (PL)
+            type: string
+            list: true
+          - name: artists_en
+            label: Artyści (EN)
+            type: string
+            list: true
+          - name: studios_pl
+            label: Studia i formacje (PL)
+            type: string
+            list: true
+          - name: studios_en
+            label: Studia i formacje (EN)
+            type: string
+            list: true
+          - name: venues_pl
+            label: Sceny i lokacje (PL)
+            type: string
+            list: true
+          - name: venues_en
+            label: Sceny i lokacje (EN)
+            type: string
+            list: true
+
+      - name: contact
+        label: Kontakt i Social Media
+        type: object
+        fields:
+          - name: email
+            label: Adres e-mail
+            type: string
+            required: true
+          - name: instagram_handle
+            label: Instagram (@...)
+            type: string
+          - name: instagram_url
+            label: Link do Instagrama
+            type: string
+          - name: youtube_handle
+            label: YouTube (@...)
+            type: string
+          - name: youtube_url
+            label: Link do YouTube
+            type: string
+          - name: formspree_endpoint
+            label: Formspree Endpoint (opcjonalnie, do formularza bez klienta poczty)
+            type: string
+          - name: note_pl
+            label: Krótki opis przy kontakcie (PL)
+            type: text
+          - name: note_en
+            label: Krótki opis przy kontakcie (EN)
+            type: text

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Closed Training Group Seasons 4, 5, 6">
+  <rect width="800" height="600" fill="#141418"/>
+  <g stroke="#f4f4f6" stroke-opacity="0.1" stroke-width="1">
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="266" y1="0" x2="266" y2="600"/>
+    <line x1="533" y1="0" x2="533" y2="600"/>
+  </g>
+  <text x="400" y="248" text-anchor="middle" fill="#f4f4f6" font-family="sans-serif" font-weight="800" font-size="48" letter-spacing="6">CLOSED TRAINING</text>
+  <text x="400" y="310" text-anchor="middle" fill="#f4f4f6" font-family="sans-serif" font-weight="800" font-size="48" letter-spacing="6">GROUP</text>
+  <rect x="285" y="346" width="230" height="42" rx="21" fill="#c81d32"/>
+  <text x="400" y="373" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="700" font-size="18" letter-spacing="5">S4 · S5 · S6</text>
+  <text x="400" y="530" text-anchor="middle" fill="#9a9aa4" font-family="monospace" font-size="14" letter-spacing="5">WARSAW // SELECTIVE</text>
+</svg>

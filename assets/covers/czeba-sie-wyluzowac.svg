@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Czeba Się Wyluzować Poznań">
+  <rect width="800" height="600" fill="#e4e4e8"/>
+  <rect x="40" y="40" width="720" height="520" fill="none" stroke="#0e0e10" stroke-width="2"/>
+  <text x="400" y="255" text-anchor="middle" fill="#0e0e10" font-family="sans-serif" font-size="42" font-weight="800" letter-spacing="9">CZEBA SIĘ</text>
+  <text x="400" y="320" text-anchor="middle" fill="#7e1226" font-family="sans-serif" font-weight="800" font-size="52" letter-spacing="5">WYLUZOWAĆ</text>
+  <rect x="320" y="352" width="160" height="4" fill="#0e0e10"/>
+  <text x="400" y="512" text-anchor="middle" fill="#3a3a42" font-family="monospace" font-size="14" letter-spacing="5">CREW &amp; STUDIO // POZNAŃ</text>
+</svg>
