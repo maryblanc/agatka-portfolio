@@ -354,7 +354,7 @@ function renderGallery() {
       item.src.includes('twoj-dawid-live') ||
       item.src.includes('twoj-dawid-clip');
     btn.className = isLandscape ? 'gallery-item is-wide' : 'gallery-item';
-    btn.addEventListener('click', () => openLightbox(item));
+    btn.addEventListener('click', () => openLightbox(item, idx, items.length));
 
     const img = document.createElement('img');
     img.src = resolveAssetPath(item.src);
@@ -505,11 +505,13 @@ function openProjectModal(proj) {
   document.body.style.overflow = 'hidden';
 }
 
-function openLightbox(item) {
+function openLightbox(item, idx, total) {
   const modal = document.getElementById('lightbox-modal');
   const img = document.getElementById('lightbox-img');
   img.src = resolveAssetPath(item.src);
   img.alt = state.data.profile.name;
+  document.getElementById('lightbox-caption').textContent =
+    `${String(idx + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
   modal.hidden = false;
   document.body.style.overflow = 'hidden';
 }

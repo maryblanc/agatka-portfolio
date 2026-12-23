@@ -876,19 +876,26 @@ html[data-theme="mono"] .studio-sub {
 }
 
 .gallery-frame-id {
-  display: none;
+  display: block;
   position: absolute;
-  top: 0.55rem;
+  top: 0.6rem;
   left: 0.65rem;
   font-family: var(--mono);
-  font-size: 0.65rem;
-  color: #ffffff;
-  background: rgba(0, 0, 0, 0.72);
-  padding: 0.15rem 0.4rem;
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  color: #f3ece6;
+  background: rgba(11, 9, 10, 0.72);
+  padding: 0.16rem 0.44rem;
 }
 
 html[data-theme="vhs"] .gallery-frame-id {
-  display: block;
+  background: rgba(16, 20, 34, 0.84);
+  color: #ffffff;
+}
+
+html[data-theme="mono"] .gallery-frame-id {
+  background: #0a0a0a;
+  color: #ffffff;
 }
 
 /* =========================================================
