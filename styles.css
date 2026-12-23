@@ -627,12 +627,14 @@ html[data-theme="mono"] .hero-photo-wrap {
 }
 
 .project-card .project-media {
-  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, outline-color 0.25s ease;
 }
 
 .project-card:hover .project-media {
   transform: scale(1.016);
   border-color: var(--accent);
+  outline: 3px solid var(--accent);
+  outline-offset: -1px;
 }
 
 .gallery-grid .gallery-item {
@@ -640,7 +642,8 @@ html[data-theme="mono"] .hero-photo-wrap {
   transition:
     transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
     opacity 0.4s ease,
-    border-color 0.3s ease,
+    border-color 0.25s ease,
+    outline-color 0.25s ease,
     box-shadow 0.4s ease;
 }
 
@@ -653,6 +656,8 @@ html[data-theme="mono"] .hero-photo-wrap {
   transform: scale(1.04) !important;
   z-index: 4;
   border-color: var(--accent);
+  outline: 3px solid var(--accent);
+  outline-offset: -1px;
   box-shadow: 0 20px 44px rgba(0, 0, 0, 0.34);
 }
 
@@ -844,6 +849,8 @@ html[data-theme="mono"] .project-title {
 
 .studio-item:hover {
   border-color: var(--accent);
+  outline: 3px solid var(--accent);
+  outline-offset: -1px;
 }
 
 .studio-logo-stage {
@@ -1382,6 +1389,8 @@ html[data-theme="mono"] .contact-v {
 .logo-option-card.is-selected,
 .logo-option-card:hover {
   border-color: var(--accent);
+  outline: 2.5px solid var(--accent);
+  outline-offset: -1px;
 }
 
 .logo-specimen-dark {
