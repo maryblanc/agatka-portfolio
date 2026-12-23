@@ -351,8 +351,6 @@ function renderGallery() {
     const btn = document.createElement('button');
     btn.type = 'button';
     const isLandscape =
-      item.src.includes('dance-led-2') ||
-      item.src.includes('dance-led-3') ||
       item.src.includes('twoj-dawid-live') ||
       item.src.includes('twoj-dawid-clip');
     btn.className = isLandscape ? 'gallery-item is-wide' : 'gallery-item';
@@ -362,6 +360,9 @@ function renderGallery() {
     img.src = resolveAssetPath(item.src);
     img.alt = pick(item, 'caption') || state.data.profile.name;
     img.loading = 'lazy';
+    if (item.src.includes('dance-led-2')) {
+      img.style.objectPosition = '68% center';
+    }
 
     const frameId = document.createElement('span');
     frameId.className = 'gallery-frame-id';
@@ -657,7 +658,7 @@ async function init() {
       state.data = JSON.parse(draftRaw);
       document.getElementById('draft-banner').hidden = false;
     } else {
-      const res = await fetch('./data/portfolio.json');
+      const res = await fetch('./data/portfolio.json', { cache: 'no-cache' });
       state.data = await res.json();
     }
 
