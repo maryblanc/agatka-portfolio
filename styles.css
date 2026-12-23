@@ -905,11 +905,6 @@ html[data-theme="mono"] .studio-logo-img[data-surface="light"] {
   opacity: 0.95;
 }
 
-html[data-theme="vhs"] .studio-item {
-  border-color: #101422;
-  box-shadow: 3px 3px 0 rgba(24, 59, 240, 0.22);
-}
-
 .studio-meta {
   border-top: 1px solid var(--line);
   padding-top: 0.85rem;
