@@ -1,21 +1,22 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl" data-theme="cinema">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Panel CMS — Agatka Blandzi Portfolio</title>
+  <title>Panel CMS — Agatka Blandzi</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
   <style>
     .editor-bar {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(236, 236, 238, 0.95);
+      background: rgba(11, 9, 10, 0.96);
       backdrop-filter: blur(10px);
-      border-bottom: 1px solid rgba(20, 20, 24, 0.14);
+      border-bottom: 1px solid var(--line);
       padding: 0.9rem 0;
     }
     .editor-bar-inner {
@@ -31,20 +32,18 @@
       gap: 0.6rem;
     }
     .editor-shell {
-      padding: 2.2rem 0 4.5rem;
+      padding: 2rem 0 4rem;
       display: grid;
-      gap: 2rem;
+      gap: 1.75rem;
     }
     .cms-info {
-      padding: 1.25rem 1.4rem;
-      background: var(--bg-elevated);
+      padding: 1.15rem 1.35rem;
+      background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: var(--radius);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
     }
-    .cms-info strong {
-      font-weight: 600;
-    }
+    .cms-info strong { color: var(--ink); }
     .cms-tabs {
       display: flex;
       flex-wrap: wrap;
@@ -53,29 +52,27 @@
       padding-bottom: 1rem;
     }
     .cms-tab {
-      padding: 0.55rem 1rem;
+      padding: 0.5rem 0.95rem;
       border: 1px solid var(--line);
-      background: var(--bg-card);
-      font-size: 0.78rem;
-      letter-spacing: 0.12em;
+      background: var(--surface);
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-      border-radius: var(--radius);
     }
     .cms-tab.is-active {
-      background: var(--ink);
-      color: var(--accent-ink);
-      border-color: var(--ink);
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
     }
-    .cms-panel[hidden] {
-      display: none;
-    }
-    .cms-card {
-      background: var(--bg-card);
+    .cms-panel[hidden] { display: none; }
+    .cms-card,
+    .project-item {
+      background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 1.5rem;
+      padding: 1.4rem;
       display: grid;
-      gap: 1.15rem;
+      gap: 1rem;
     }
     .cms-grid-2 {
       display: grid;
@@ -87,8 +84,9 @@
       gap: 0.35rem;
     }
     .cms-field label {
-      font-size: 0.72rem;
-      letter-spacing: 0.12em;
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--ink-muted);
     }
@@ -99,52 +97,34 @@
       padding: 0.65rem 0.8rem;
       background: var(--bg);
       border: 1px solid var(--line);
-      border-radius: var(--radius);
       font: inherit;
       color: var(--ink);
-    }
-    .project-item {
-      border: 1px solid var(--line);
-      background: var(--bg-card);
-      border-radius: var(--radius);
-      padding: 1.25rem;
-      display: grid;
-      gap: 1rem;
     }
     .project-item-head {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
       justify-content: space-between;
+      align-items: center;
       gap: 0.75rem;
       padding-bottom: 0.75rem;
       border-bottom: 1px solid var(--line);
     }
     .project-item-title {
-      font-family: var(--serif);
-      font-size: 1.45rem;
       margin: 0;
+      font-family: var(--display);
+      font-size: 1.4rem;
+      font-weight: 500;
     }
-    .mini-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-    }
+    .mini-actions { display: flex; gap: 0.45rem; }
     .mini-btn {
-      padding: 0.35rem 0.7rem;
-      font-size: 0.72rem;
-      letter-spacing: 0.08em;
+      padding: 0.35rem 0.65rem;
+      font-family: var(--mono);
+      font-size: 0.68rem;
       text-transform: uppercase;
       border: 1px solid var(--line);
       background: var(--bg);
-      border-radius: var(--radius);
     }
-    .mini-btn:hover {
-      border-color: var(--ink);
-    }
-    .mini-btn.is-danger {
-      color: #8b2e2e;
-    }
+    .mini-btn.is-danger { color: #ff7b89; }
     .img-upload-row {
       display: flex;
       flex-wrap: wrap;
@@ -152,35 +132,31 @@
       gap: 1rem;
     }
     .img-preview {
-      width: 88px;
-      height: 66px;
+      width: 84px;
+      height: 64px;
       object-fit: cover;
       border: 1px solid var(--line);
-      background: var(--bg-elevated);
+      background: #000;
     }
-    .img-preview[hidden] {
-      display: none;
-    }
+    .img-preview[hidden] { display: none; }
     .cms-toast {
-      font-size: 0.85rem;
-      color: var(--accent);
-      min-height: 1.2em;
+      margin-top: 0.45rem;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: #ff8e9c;
+      min-height: 1.1em;
     }
     @media (max-width: 720px) {
-      .cms-grid-2 {
-        grid-template-columns: 1fr;
-      }
+      .cms-grid-2 { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
   <header class="editor-bar">
     <div class="container editor-bar-inner">
-      <div>
-        <a href="./index.html" class="brand-mark">← Agatka Blandzi</a>
-      </div>
+      <a href="./index.html" class="brand-mark">← Agatka Blandzi</a>
       <div class="editor-actions">
-        <button type="button" class="btn btn-primary" id="save-preview-btn">Zapisz podgląd na żywo</button>
+        <button type="button" class="btn btn-primary" id="save-preview-btn">Zapisz podgląd</button>
         <a href="./index.html" class="btn btn-ghost">Otwórz stronę</a>
         <button type="button" class="btn btn-ghost" id="download-json-btn">Pobierz portfolio.json</button>
         <button type="button" class="btn btn-ghost" id="reset-draft-btn">Przywróć oryginał</button>
@@ -191,30 +167,30 @@
 
   <main class="container editor-shell">
     <div class="cms-info">
-      <strong>Prosty Panel CMS (bez kodowania):</strong> Możesz tu od razu zmieniać opisy, dodawać nowe projekty i wgrywać zdjęcia z komputera lub telefonu, a potem kliknąć <em>Zapisz podgląd na żywo</em>, żeby zobaczyć efekt na stronie głównej. Po wrzuceniu repozytorium na GitHub Pages podłączysz w minutę darmowy panel <a href="https://app.pagescms.org/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">app.pagescms.org</a> (plik <code>.pages.yml</code> jest już skonfigurowany) — wtedy każde kliknięcie <em>Save</em> automatycznie zaktualizuje publiczną stronę w internecie.
+      <strong>Panel CMS:</strong> Tutaj możesz edytować projekty, zdjęcia, studia i bio bez dotykania kodu. Na GitHub Pages połącz repozytorium z darmowym <a href="https://app.pagescms.org/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;color:var(--ink);">app.pagescms.org</a> (plik <code>.pages.yml</code> jest gotowy), żeby każde <em>Save</em> automatycznie publikowało zmiany online.
     </div>
 
     <div class="cms-tabs" role="tablist">
       <button type="button" class="cms-tab is-active" data-tab="projects">Projekty</button>
-      <button type="button" class="cms-tab" data-tab="hero">Zdjęcia i Góra strony</button>
-      <button type="button" class="cms-tab" data-tab="about">O mnie &amp; CV</button>
+      <button type="button" class="cms-tab" data-tab="studios">Studia (Logo)</button>
+      <button type="button" class="cms-tab" data-tab="hero">Hero &amp; O mnie</button>
       <button type="button" class="cms-tab" data-tab="contact">Kontakt</button>
     </div>
 
     <section class="cms-panel" id="panel-projects">
-      <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem; margin-bottom:1rem;">
-        <h2 class="section-title" style="font-size:2rem;">Lista projektów</h2>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+        <h2 class="section-title" style="font-size:1.8rem;">Projekty</h2>
         <button type="button" class="btn btn-primary" id="add-project-btn">+ Dodaj projekt</button>
       </div>
-      <div id="projects-editor-list" style="display:grid; gap:1.2rem;"></div>
+      <div id="projects-editor-list" style="display:grid;gap:1rem;"></div>
+    </section>
+
+    <section class="cms-panel" id="panel-studios" hidden>
+      <div id="studios-editor-list" style="display:grid;gap:1rem;"></div>
     </section>
 
     <section class="cms-panel" id="panel-hero" hidden>
       <div class="cms-card" id="hero-editor-form"></div>
-    </section>
-
-    <section class="cms-panel" id="panel-about" hidden>
-      <div class="cms-card" id="about-editor-form"></div>
     </section>
 
     <section class="cms-panel" id="panel-contact" hidden>

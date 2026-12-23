@@ -4,60 +4,45 @@ media:
 
 content:
   - name: portfolio
-    label: Portfolio & CV (Agatka Blandzi)
+    label: Portfolio (Agatka Blandzi)
     type: file
     path: data/portfolio.json
     fields:
       - name: profile
-        label: Nagłówek i strona główna (Hero)
+        label: Góra strony (Hero)
         type: object
         fields:
           - name: name
             label: Imię i nazwisko
             type: string
             required: true
-          - name: monogram
-            label: Monogram (np. AB)
-            type: string
           - name: tagline_pl
-            label: Podtytuł (PL)
+            label: Rola (PL)
             type: string
           - name: tagline_en
-            label: Podtytuł (EN)
+            label: Rola (EN)
             type: string
           - name: location_pl
-            label: Miasto / Baza (PL)
+            label: Miasta (PL)
             type: string
           - name: location_en
-            label: Miasto / Baza (EN)
+            label: Miasta (EN)
             type: string
           - name: hero_image
-            label: Zdjęcie główne (Hero)
+            label: Zdjęcie główne
             type: image
-          - name: hero_caption_pl
-            label: Podpis pod zdjęciem (PL)
-            type: string
-          - name: hero_caption_en
-            label: Podpis pod zdjęciem (EN)
-            type: string
-          - name: statement_pl
-            label: Krótkie hasło / cytat (PL)
-            type: string
-          - name: statement_en
-            label: Krótkie hasło / cytat (EN)
-            type: string
           - name: showreel_youtube
-            label: Link do głównego wideo / Showreel (YouTube)
+            label: Główne wideo (YouTube)
             type: string
           - name: showreel_label_pl
-            label: Napis na przycisku wideo (PL)
+            label: Przycisk wideo (PL)
             type: string
           - name: showreel_label_en
-            label: Napis na przycisku wideo (EN)
+            label: Przycisk wideo (EN)
             type: string
 
       - name: projects
-        label: Projekty / Wybrane prace
+        label: Projekty
         type: object
         list: true
         collapsible:
@@ -65,14 +50,11 @@ content:
           summary: "{year} — {title}"
         fields:
           - name: id
-            label: ID projektu (bez spacji, np. koncert-2026)
+            label: ID projektu
             type: string
             required: true
-          - name: featured
-            label: Wyróżniony
-            type: boolean
           - name: year
-            label: Rok / Sezony (np. 2025)
+            label: Rok
             type: string
             required: true
           - name: category
@@ -82,25 +64,17 @@ content:
               values:
                 - value: stage
                   label: Scena & Koncerty
-                - value: original
-                  label: Autorskie & Wideo
-                - value: training
-                  label: Formacje & Studia
+                - value: video
+                  label: Wideo / Autorskie
           - name: title
-            label: Tytuł projektu
+            label: Tytuł
             type: string
             required: true
-          - name: subtitle_pl
-            label: Podtytuł (PL)
-            type: string
-          - name: subtitle_en
-            label: Podtytuł (EN)
-            type: string
           - name: role_pl
-            label: Rola (PL, np. Tancerka / Choreografia)
+            label: Rola (PL)
             type: string
           - name: role_en
-            label: Rola (EN, np. Dancer / Choreography)
+            label: Rola (EN)
             type: string
           - name: context_pl
             label: Miejsce / Kontekst (PL)
@@ -109,48 +83,102 @@ content:
             label: Miejsce / Kontekst (EN)
             type: string
           - name: description_pl
-            label: Opis (PL)
+            label: Krótki opis (PL)
             type: text
           - name: description_en
-            label: Opis (EN)
+            label: Krótki opis (EN)
             type: text
-          - name: credits_pl
-            label: Creditsy / Dodatkowe info (PL)
-            type: string
-          - name: credits_en
-            label: Creditsy / Dodatkowe info (EN)
-            type: string
           - name: image
-            label: Zdjęcie projektu
+            label: Zdjęcie / Plakat
             type: image
           - name: youtube_url
-            label: Link do YouTube (opcjonalnie)
+            label: Link do YouTube
             type: string
-          - name: external_url
-            label: Link zewnętrzny (np. Instagram / artykuł, opcjonalnie)
+
+      - name: studios
+        label: Studia & Agencje (z logo)
+        type: object
+        list: true
+        collapsible:
+          collapsed: true
+          summary: "{name} ({years})"
+        fields:
+          - name: name
+            label: Nazwa studia / grupy
+            type: string
+            required: true
+          - name: role_pl
+            label: Rola (PL)
+            type: string
+          - name: role_en
+            label: Rola (EN)
+            type: string
+          - name: city_pl
+            label: Miasto (PL)
+            type: string
+          - name: city_en
+            label: Miasto (EN)
+            type: string
+          - name: years
+            label: Lata / Sezony
+            type: string
+          - name: logo
+            label: Oryginalne logo (PNG/JPG)
+            type: image
+          - name: logo_surface
+            label: Tło oryginału (dark = czarne tło, light = białe tło)
+            type: select
+            options:
+              values:
+                - value: dark
+                  label: Ciemne / czarne tło
+                - value: light
+                  label: Jasne / białe tło
+
+      - name: gallery
+        label: Galeria zdjęć
+        type: object
+        list: true
+        collapsible:
+          collapsed: true
+          summary: "{caption_pl} — {src}"
+        fields:
+          - name: src
+            label: Zdjęcie
+            type: image
+          - name: tag
+            label: Kategoria
+            type: select
+            options:
+              values:
+                - value: stage
+                  label: Scena & Taniec
+                - value: editorial
+                  label: Editorial
+                - value: casting
+                  label: Casting
+          - name: caption_pl
+            label: Podpis (PL)
+            type: string
+          - name: caption_en
+            label: Podpis (EN)
             type: string
 
       - name: about
-        label: O mnie i Dane Castingowe
+        label: O mnie & Dane
         type: object
         fields:
           - name: portrait_image
-            label: Zdjęcie portretowe w sekcji O mnie
+            label: Zdjęcie portretowe
             type: image
-          - name: lead_pl
-            label: Wstęp / Akapit główny (PL)
+          - name: bio_pl
+            label: Krótkie bio (PL)
             type: text
-          - name: lead_en
-            label: Wstęp / Akapit główny (EN)
+          - name: bio_en
+            label: Krótkie bio (EN)
             type: text
-          - name: body_pl
-            label: Pełny opis / Bio (PL)
-            type: text
-          - name: body_en
-            label: Pełny opis / Bio (EN)
-            type: text
-          - name: casting_facts
-            label: Fakty castingowe (Języki, Prawo jazdy, Szkoła muzyczna)
+          - name: facts
+            label: Podstawowe dane
             type: object
             list: true
             collapsible:
@@ -170,82 +198,26 @@ content:
                 label: Wartość (EN)
                 type: string
 
-      - name: skills
-        label: Kluczowe atuty i umiejętności (4 kafelki)
-        type: object
-        list: true
-        collapsible:
-          collapsed: true
-          summary: "{title_pl}"
-        fields:
-          - name: title_pl
-            label: Tytuł (PL)
-            type: string
-          - name: title_en
-            label: Tytuł (EN)
-            type: string
-          - name: detail_pl
-            label: Opis (PL)
-            type: text
-          - name: detail_en
-            label: Opis (EN)
-            type: text
-
-      - name: collaborations
-        label: Lista współprac (Artyści / Studia / Sceny)
-        type: object
-        fields:
-          - name: artists_pl
-            label: Artyści (PL)
-            type: string
-            list: true
-          - name: artists_en
-            label: Artyści (EN)
-            type: string
-            list: true
-          - name: studios_pl
-            label: Studia i formacje (PL)
-            type: string
-            list: true
-          - name: studios_en
-            label: Studia i formacje (EN)
-            type: string
-            list: true
-          - name: venues_pl
-            label: Sceny i lokacje (PL)
-            type: string
-            list: true
-          - name: venues_en
-            label: Sceny i lokacje (EN)
-            type: string
-            list: true
-
       - name: contact
-        label: Kontakt i Social Media
+        label: Kontakt
         type: object
         fields:
           - name: email
-            label: Adres e-mail
+            label: E-mail
             type: string
             required: true
           - name: instagram_handle
-            label: Instagram (@...)
+            label: Instagram (@)
             type: string
           - name: instagram_url
-            label: Link do Instagrama
+            label: Link Instagram
             type: string
           - name: youtube_handle
-            label: YouTube (@...)
+            label: YouTube (@)
             type: string
           - name: youtube_url
-            label: Link do YouTube
+            label: Link YouTube
             type: string
           - name: formspree_endpoint
-            label: Formspree Endpoint (opcjonalnie, do formularza bez klienta poczty)
+            label: Formspree Endpoint (opcjonalnie)
             type: string
-          - name: note_pl
-            label: Krótki opis przy kontakcie (PL)
-            type: text
-          - name: note_en
-            label: Krótki opis przy kontakcie (EN)
-            type: text

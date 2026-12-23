@@ -1,229 +1,146 @@
 {
   "profile": {
     "name": "Agatka Blandzi",
-    "monogram": "AB",
     "tagline_pl": "Tancerka · Choreografka · Instruktorka",
     "tagline_en": "Dancer · Choreographer · Instructor",
     "location_pl": "Poznań / Warszawa",
-    "location_en": "Poznań & Warsaw, Poland",
-    "hero_image": "",
-    "hero_caption_pl": "Scena · Ruch · Kamera",
-    "hero_caption_en": "Stage · Movement · Camera",
-    "statement_pl": "Muzykalność w ruchu, naturalna obecność na scenie i przed kamerą.",
-    "statement_en": "Musicality at the core. Movement built for stage and camera.",
+    "location_en": "Poznań / Warsaw",
+    "hero_image": "assets/photos/hero-editorial.jpg",
     "showreel_youtube": "https://youtu.be/aPrQ5N7Rvy0",
-    "showreel_label_pl": "Zobacz projekt GOLDWING",
-    "showreel_label_en": "Watch GOLDWING"
+    "showreel_label_pl": "GOLDWING — Film (2025)",
+    "showreel_label_en": "GOLDWING — Film (2025)"
   },
-  "about": {
-    "lead_pl": "18-letnia tancerka, instruktorka i choreografka łącząca Poznań z Warszawą — z wieloletnim doświadczeniem scenicznym i wykształceniem muzycznym.",
-    "lead_en": "18-year-old dancer, choreographer, and instructor working between Poznań and Warsaw, combining commercial stage presence with years of classical music training.",
-    "body_pl": "Swoją taneczną drogę zaczynała w Poznaniu — rozwijając się ze studiem Czeba Się Wyluzować oraz prowadząc własne zajęcia w Dance.Lab. Kolejnym krokiem stała się Warszawa, gdzie przez trzy kolejne edycje trenowała w Closed Training Group (Sezony 4, 5 i 6) oraz dołączyła do ekipy BAZA — Legion.\n\nWystępowała na największych polskich scenach stadionowych podczas trasy Obrotowy Tour 2026 Dawida Podsiadły — na Stadionie Śląskim w Chorzowie oraz na PGE Narodowym w Warszawie — a także współpracuje koncertowo z wokalistą Twój, Dawid. W 2025 roku stworzyła własny projekt wideo-taneczny GOLDWING w Perle Żeliszowa, odpowiadając za pomysł, choreografię i reżyserię 8-osobowej obsady.\n\nPoza tańcem od lat jest związana z muzyką — skończyła szkołę muzyczną, gra na skrzypcach i śpiewa, co przekłada się na jej wyczucie rytmu i pracy z dźwiękiem. Ukończyła amerykańskie liceum zdalne, dzięki czemu mówi po angielsku tak swobodnie jak po polsku. Ma prawo jazdy kat. B, świetnie odnajduje się na planach i w trasie — jest słowna, dobrze zorganizowana i otwarta na twórczą współpracę.",
-    "body_en": "Agatka came up through Poznań's dance scene—training and performing with Czeba Się Wyluzować and going on to teach regular classes at Dance.Lab. Her work soon expanded to Warsaw, where she trained across three consecutive seasons of Closed Training Group (Seasons 4, 5 & 6) and became part of the BAZA — Legion roster.\n\nShe has performed on Poland's biggest stadium stages during Dawid Podsiadło's Obrotowy Tour 2026—at Silesian Stadium in Chorzów and PGE Narodowy in Warsaw—and collaborates live with artists including Twój, Dawid. In 2025, she conceived, choreographed, and directed GOLDWING, an independent eight-dancer dance film shot at Perła Żeliszowa.\n\nBefore stepping onto commercial stages, Agatka spent years in music school playing the violin and singing—a foundation that shapes every detail of her phrasing and stage timing. Having graduated from a US online high school, she speaks fluent, native-level English, holds a full driver's license, and brings calm, reliable focus to every set and tour.",
-    "portrait_image": "",
-    "casting_facts": [
-      {
-        "label_pl": "Miasta / Mobilność",
-        "label_en": "Based In",
-        "value_pl": "Poznań & Warszawa · Prawo jazdy kat. B",
-        "value_en": "Poznań & Warsaw · Full Driver's License"
-      },
-      {
-        "label_pl": "Języki",
-        "label_en": "Languages",
-        "value_pl": "Polski (ojczysty), Angielski (biegły — amerykańskie liceum)",
-        "value_en": "Polish (Native), English (Bilingual · US High School Graduate)"
-      },
-      {
-        "label_pl": "Muzyka",
-        "label_en": "Music & Voice",
-        "value_pl": "Szkoła muzyczna · Skrzypce · Śpiew",
-        "value_en": "Music School · Violin · Vocals"
-      },
-      {
-        "label_pl": "Obszary pracy",
-        "label_en": "Specialties",
-        "value_pl": "Koncerty stadionowe · Kamera · Choreografia · Prowadzenie zajęć",
-        "value_en": "Stadium Tours · Camera Work · Choreography · Teaching"
-      }
-    ]
-  },
-  "skills": [
-    {
-      "title_pl": "Scena i kamera",
-      "title_en": "Stage & Camera",
-      "detail_pl": "Koncerty stadionowe, występy na żywo, teledyski oraz praca w formacji i solo.",
-      "detail_en": "Stadium tours, live concerts, music videos, ensemble & solo performance."
-    },
-    {
-      "title_pl": "Choreografia i reżyseria",
-      "title_en": "Choreography & Direction",
-      "detail_pl": "Od pomysłu i prób po prowadzenie grupy tancerzy na planie zdjęciowym.",
-      "detail_en": "Concept development, rehearsal leadership, and on-set creative direction."
-    },
-    {
-      "title_pl": "Szkoła muzyczna",
-      "title_en": "Music & Voice",
-      "detail_pl": "Gra na skrzypcach, śpiew i wyczucie muzyki wyniesione z wieloletniej edukacji.",
-      "detail_en": "Years of formal training in violin and vocals—deep musicality on stage."
-    },
-    {
-      "title_pl": "Język i organizacja",
-      "title_en": "Set-Ready & Bilingual",
-      "detail_pl": "Dwujęzyczny angielski, prawo jazdy kat. B, terminowość i spokój w pracy na planie.",
-      "detail_en": "Native-level English, full driver's license, punctual and collaborative."
-    }
-  ],
   "projects": [
     {
       "id": "goldwing-2025",
-      "featured": true,
       "year": "2025",
-      "category": "original",
+      "category": "video",
       "title": "GOLDWING",
-      "subtitle_pl": "Autorski film taneczny",
-      "subtitle_en": "Independent Dance Film",
       "role_pl": "Choreografia, koncept, reżyseria",
       "role_en": "Choreography, Concept & Direction",
-      "context_pl": "Perła Żeliszowa · Muzyka: Billie Eilish",
-      "context_en": "Perła Żeliszowa · Music: Billie Eilish",
-      "description_pl": "Autorski projekt wideo-taneczny rozwijany przez 8 miesięcy (od pierwszych szkiców w listopadzie 2024 do premiery w październiku 2025) z udziałem 8 tancerek we wnętrzach Perły Żeliszowa. Opowieść o napięciu między niepokojem a spokojem, mrokiem a nadzieją.",
-      "description_en": "An independent eight-dancer film developed over eight months and shot inside the historic Perła Żeliszowa. Explores the contrast between stillness and tension, shadow and hope.",
-      "credits_pl": "Kamera i montaż: Sara Gorzkiewicz · Obsada: 8 tancerek · Perła Żeliszowa",
-      "credits_en": "DP & Edit: Sara Gorzkiewicz · Cast: 8 dancers · Perła Żeliszowa",
+      "context_pl": "Perła Żeliszowa · Film taneczny",
+      "context_en": "Perła Żeliszowa · Dance Film",
+      "description_pl": "Autorski film taneczny z udziałem 8 tancerek nagrany w Perle Żeliszowa (muzyka: Billie Eilish). Kamera i montaż: Sara Gorzkiewicz.",
+      "description_en": "Independent 8-dancer dance film shot at Perła Żeliszowa (music: Billie Eilish). Camera & edit: Sara Gorzkiewicz.",
       "image": "",
-      "youtube_url": "https://youtu.be/aPrQ5N7Rvy0",
-      "external_url": "https://youtu.be/aPrQ5N7Rvy0"
+      "youtube_url": "https://youtu.be/aPrQ5N7Rvy0"
     },
     {
-      "id": "dawid-podsiadlo-stadium",
-      "featured": true,
+      "id": "dawid-podsiadlo-2026",
       "year": "2026",
       "category": "stage",
-      "title": "Dawid Podsiadło",
-      "subtitle_pl": "Obrotowy Tour 2026 — Koncerty stadionowe",
-      "subtitle_en": "Obrotowy Tour 2026 — Stadium Shows",
+      "title": "Dawid Podsiadło — Obrotowy Tour",
       "role_pl": "Tancerka",
       "role_en": "Dancer",
       "context_pl": "PGE Narodowy (Warszawa) · Stadion Śląski (Chorzów)",
       "context_en": "PGE Narodowy (Warsaw) · Silesian Stadium (Chorzów)",
-      "description_pl": "Występ w oprawie tanecznej trasy stadionowej Obrotowy Tour 2026 Dawida Podsiadły — na Superauto.pl Stadionie Śląskim w Chorzowie (6–7 czerwca 2026) oraz na PGE Narodowym w Warszawie (27–28 czerwca 2026).",
-      "description_en": "Performed in the dance ensemble for Dawid Podsiadło's Obrotowy Tour 2026 stadium shows at Superauto.pl Silesian Stadium in Chorzów (June 2026) and PGE Narodowy in Warsaw (June 2026).",
-      "credits_pl": "Obrotowy Tour 2026 · Scena 360° · Chorzów & Warszawa",
-      "credits_en": "Obrotowy Tour 2026 · 360° Stage · Chorzów & Warsaw",
+      "description_pl": "Koncerty stadionowe w ramach trasy Obrotowy Tour 2026 — Chorzów (6–7 czerwca) i Warszawa (27–28 czerwca).",
+      "description_en": "Stadium shows on the Obrotowy Tour 2026 — Chorzów (June 6–7) and Warsaw (June 27–28).",
       "image": "assets/uploads/dawid-podsiadlo-obrotowy.jpg",
       "image_fit": "contain",
-      "youtube_url": "",
-      "external_url": ""
+      "youtube_url": ""
     },
     {
       "id": "twoj-dawid",
-      "featured": true,
       "year": "2024–2026",
       "category": "stage",
       "title": "Twój, Dawid",
-      "subtitle_pl": "Współpraca koncertowa",
-      "subtitle_en": "Live Performance Collaboration",
-      "role_pl": "Tancerka / Performerka",
-      "role_en": "Dancer / Performer",
-      "context_pl": "Koncerty & projekty muzyczne",
-      "context_en": "Live Shows & Visuals",
-      "description_pl": "Stała współpraca sceniczna i ruchowa z niezależnym wokalistą i autorem tekstów Twój, Dawid (Dawid Tysowski).",
-      "description_en": "Ongoing live performance and movement collaboration with Polish vocalist and songwriter Twój, Dawid (Dawid Tysowski).",
-      "credits_pl": "Artysta: Twój, Dawid",
-      "credits_en": "Artist: Twój, Dawid",
-      "image": "assets/covers/twoj-dawid.svg",
-      "youtube_url": "",
-      "external_url": ""
-    },
-    {
-      "id": "baza-legion",
-      "featured": true,
-      "year": "2024–2026",
-      "category": "training",
-      "title": "BAZA — Legion",
-      "subtitle_pl": "Agencja & projekt taneczny",
-      "subtitle_en": "Talent Roster & Collective",
       "role_pl": "Tancerka",
       "role_en": "Dancer",
-      "context_pl": "BAZA Talent · Warszawa",
-      "context_en": "BAZA Talent · Warsaw",
-      "description_pl": "Tancerka agencji BAZA oraz formacji projektowej Legion w Warszawie, działającej przy produkcjach scenicznych, telewizyjnych i komercyjnych.",
-      "description_en": "Roster dancer with BAZA Talent and the Legion collective in Warsaw, focused on live concerts, broadcast television, and commercial productions.",
-      "credits_pl": "BAZA Talent · Warszawa",
-      "credits_en": "BAZA Talent · Warsaw",
-      "image": "assets/covers/baza-legion.svg",
-      "youtube_url": "",
-      "external_url": ""
-    },
-    {
-      "id": "closed-training-group",
-      "featured": false,
-      "year": "Sezony 4, 5, 6",
-      "category": "training",
-      "title": "Closed Training Group",
-      "subtitle_pl": "Zamknięta grupa treningowa",
-      "subtitle_en": "Closed Training Program",
-      "role_pl": "Tancerka (Sezony 4, 5 i 6)",
-      "role_en": "Dancer (Seasons 4, 5 & 6)",
-      "context_pl": "Warszawa",
-      "context_en": "Warsaw",
-      "description_pl": "Trzy kolejne edycje (Sezon 4, 5 i 6) w zamkniętej warszawskiej grupie treningowej — intensywna praca nad techniką, choreografią i obecnością przed kamerą.",
-      "description_en": "Three consecutive seasons (4, 5 & 6) in an auditioned Warsaw training program centered on choreography, technique, and on-camera performance.",
-      "credits_pl": "Sezon 4 · Sezon 5 · Sezon 6 · Warszawa",
-      "credits_en": "Season 4 · Season 5 · Season 6 · Warsaw",
-      "image": "assets/covers/ctg.svg",
-      "youtube_url": "",
-      "external_url": ""
-    },
-    {
-      "id": "dancelab",
-      "featured": false,
-      "year": "2025–2026",
-      "category": "training",
-      "title": "Dance.Lab",
-      "subtitle_pl": "Instruktorka tańca",
-      "subtitle_en": "Dance Instructor",
-      "role_pl": "Instruktorka / Prowadząca zajęcia",
-      "role_en": "Instructor / Regular Classes",
-      "context_pl": "Poznań",
-      "context_en": "Poznań",
-      "description_pl": "Prowadzenie regularnych zajęć choreograficznych i treningów w poznańskim studiu Dance.Lab.",
-      "description_en": "Teaching regular choreography classes and training sessions at Poznań's Dance.Lab studio.",
-      "credits_pl": "Poznań · Dance.Lab · Zajęcia regularne",
-      "credits_en": "Poznań · Dance.Lab · Regular Classes",
-      "image": "assets/covers/dancelab.svg",
-      "youtube_url": "",
-      "external_url": ""
-    },
-    {
-      "id": "czeba-sie-wyluzowac",
-      "featured": false,
-      "year": "2020–2024",
-      "category": "training",
-      "title": "Czeba Się Wyluzować",
-      "subtitle_pl": "Wieloletnia współpraca ze studiem",
-      "subtitle_en": "Studio & Crew Foundation",
-      "role_pl": "Tancerka",
-      "role_en": "Dancer",
-      "context_pl": "Poznań",
-      "context_en": "Poznań",
-      "description_pl": "Wieloletnie treningi, pokazy i projekty sceniczne w poznańskim studiu oraz ekipie Czeba Się Wyluzować.",
-      "description_en": "Multi-year training, live showcases, and crew projects with the Poznań dance studio and collective Czeba Się Wyluzować.",
-      "credits_pl": "Poznań · Hip-Hop / Commercial",
-      "credits_en": "Poznań · Hip-Hop & Commercial",
-      "image": "assets/covers/czeba-sie-wyluzowac.svg",
-      "youtube_url": "",
-      "external_url": ""
+      "context_pl": "Koncerty & projekty sceniczne",
+      "context_en": "Live Shows & Stage",
+      "description_pl": "Stała współpraca sceniczna i występy koncertowe z wokalistą Twój, Dawid.",
+      "description_en": "Ongoing live stage collaboration with Polish vocalist Twój, Dawid.",
+      "image": "assets/photos/stage-purple.jpg",
+      "youtube_url": ""
     }
   ],
-  "collaborations": {
-    "artists_pl": ["Dawid Podsiadło", "Twój, Dawid"],
-    "artists_en": ["Dawid Podsiadło", "Twój, Dawid"],
-    "studios_pl": ["Czeba Się Wyluzować (Poznań)", "Dance.Lab — instruktorka (Poznań)", "Closed Training Group S4–S6 (Warszawa)", "BAZA — Legion (Warszawa)"],
-    "studios_en": ["Czeba Się Wyluzować (Poznań)", "Dance.Lab — Instructor (Poznań)", "Closed Training Group S4–S6 (Warsaw)", "BAZA — Legion (Warsaw)"],
-    "venues_pl": ["PGE Narodowy (Warszawa)", "Superauto.pl Stadion Śląski (Chorzów)", "Perła Żeliszowa"],
-    "venues_en": ["PGE Narodowy (Warsaw)", "Silesian Stadium (Chorzów)", "Perła Żeliszowa"]
+  "studios": [
+    {
+      "name": "BAZA — Legion",
+      "role_pl": "Tancerka · Baza agencji",
+      "role_en": "Roster Dancer",
+      "city_pl": "Warszawa",
+      "city_en": "Warsaw",
+      "years": "2024–2026",
+      "logo": "assets/logos/baza.png",
+      "logo_surface": "light"
+    },
+    {
+      "name": "CTG. Closed Training Group",
+      "role_pl": "Sezony 4, 5 i 6 · by Abe Trevilla",
+      "role_en": "Seasons 4, 5 & 6 · by Abe Trevilla",
+      "city_pl": "Warszawa",
+      "city_en": "Warsaw",
+      "years": "S4–S6",
+      "logo": "assets/logos/ctg.jpg",
+      "logo_surface": "dark"
+    },
+    {
+      "name": "Dance.Lab",
+      "role_pl": "Instruktorka",
+      "role_en": "Instructor",
+      "city_pl": "Poznań",
+      "city_en": "Poznań",
+      "years": "2025–2026",
+      "logo": "assets/logos/dancelab.jpg",
+      "logo_surface": "dark"
+    },
+    {
+      "name": "Czeba Się Wyluzować",
+      "role_pl": "Tancerka",
+      "role_en": "Dancer",
+      "city_pl": "Poznań",
+      "city_en": "Poznań",
+      "years": "2020–2024",
+      "logo": "assets/logos/csw.jpg",
+      "logo_surface": "dark"
+    }
+  ],
+  "gallery": [
+    { "src": "assets/photos/stage-bw.jpg", "tag": "stage", "caption_pl": "Scena", "caption_en": "Stage" },
+    { "src": "assets/photos/subway-backbend.jpg", "tag": "stage", "caption_pl": "Ruch / Street", "caption_en": "Movement / Street" },
+    { "src": "assets/photos/editorial-crouch.jpg", "tag": "editorial", "caption_pl": "Editorial", "caption_en": "Editorial" },
+    { "src": "assets/photos/dance-smoke.jpg", "tag": "stage", "caption_pl": "Studio / Dym", "caption_en": "Studio / Smoke" },
+    { "src": "assets/photos/balaclava.jpg", "tag": "editorial", "caption_pl": "Editorial", "caption_en": "Editorial" },
+    { "src": "assets/photos/dance-led-1.jpg", "tag": "stage", "caption_pl": "Taniec / LED", "caption_en": "Dance / LED" },
+    { "src": "assets/photos/editorial-full.jpg", "tag": "editorial", "caption_pl": "Editorial", "caption_en": "Editorial" },
+    { "src": "assets/photos/backstage-furhat.jpg", "tag": "editorial", "caption_pl": "Backstage 35mm", "caption_en": "Backstage 35mm" },
+    { "src": "assets/photos/dance-led-2.jpg", "tag": "stage", "caption_pl": "Taniec / LED", "caption_en": "Dance / LED" },
+    { "src": "assets/photos/editorial-side.jpg", "tag": "editorial", "caption_pl": "Portret", "caption_en": "Portrait" },
+    { "src": "assets/photos/casting-front.jpg", "tag": "casting", "caption_pl": "Casting", "caption_en": "Casting" },
+    { "src": "assets/photos/casting-smile.jpg", "tag": "casting", "caption_pl": "Casting", "caption_en": "Casting" }
+  ],
+  "about": {
+    "portrait_image": "assets/photos/casting-front.jpg",
+    "bio_pl": "Mam 18 lat, działam między Poznaniem a Warszawą. Tańczę na scenach koncertowych — m.in. na stadionowej trasie Obrotowy Tour 2026 Dawida Podsiadły (PGE Narodowy, Stadion Śląski) oraz z Twój, Dawid. Prowadzę zajęcia w poznańskim Dance.Lab, wcześniej przez kilka lat byłam związana z Czeba Się Wyluzować, a w Warszawie trenuję w CTG. (Sezony 4–6) i działam w agencji BAZA (Legion). W 2025 wyreżyserowałam i ułożyłam choreografię do własnego filmu tanecznego GOLDWING.",
+    "bio_en": "18-year-old dancer, choreographer, and instructor working between Poznań and Warsaw. Stage credits include Dawid Podsiadło's Obrotowy Tour 2026 (PGE Narodowy, Silesian Stadium) and live shows with Twój, Dawid. I teach regular classes at Dance.Lab in Poznań, previously trained and performed with Czeba Się Wyluzować, and work in Warsaw with CTG. (Seasons 4–6) and BAZA Talent (Legion). In 2025, I directed and choreographed my own dance film, GOLDWING.",
+    "facts": [
+      {
+        "label_pl": "Miasta",
+        "label_en": "Base",
+        "value_pl": "Poznań / Warszawa",
+        "value_en": "Poznań / Warsaw"
+      },
+      {
+        "label_pl": "Muzyka",
+        "label_en": "Music",
+        "value_pl": "Szkoła muzyczna · Skrzypce · Śpiew",
+        "value_en": "Music School · Violin · Vocals"
+      },
+      {
+        "label_pl": "Języki",
+        "label_en": "Languages",
+        "value_pl": "Polski · Angielski (biegły, liceum w USA)",
+        "value_en": "Polish · English (bilingual, US High School)"
+      },
+      {
+        "label_pl": "Dodatkowo",
+        "label_en": "Details",
+        "value_pl": "Prawo jazdy kat. B",
+        "value_en": "Driver's License (Cat. B)"
+      }
+    ]
   },
   "contact": {
     "email": "zagatka.kontakt@gmail.com",
@@ -231,8 +148,6 @@
     "instagram_url": "https://www.instagram.com/agatkablandzi/",
     "youtube_handle": "@agatkablandzi2963",
     "youtube_url": "https://www.youtube.com/@agatkablandzi2963",
-    "formspree_endpoint": "",
-    "note_pl": "Zapraszam do kontaktu w sprawie koncertów, teledysków, reklam, choreografii oraz projektów zagranicznych.",
-    "note_en": "Available for concert tours, music videos, commercial shoots, choreography, and international bookings."
+    "formspree_endpoint": ""
   }
 }

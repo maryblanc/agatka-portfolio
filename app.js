@@ -1,144 +1,146 @@
 const UI_STRINGS = {
   pl: {
-    theme_bar_label: 'Wersje wyglądu:',
-    theme_street: '01 · Kinetic Bento (Burgund)',
-    theme_retro: '02 · Analog Zine (Sepia 35mm)',
-    theme_mono: '03 · Czarno-biały (B&W)',
-    hero_badge_right: 'SCENA · RUCH · KAMERA',
+    bar_theme: 'Styl:',
+    theme_cinema: '01 · Burgund',
+    theme_vhs: '02 · VHS',
+    theme_mono: '03 · B&W',
+    bar_logo: 'Logo:',
+    bar_compare_logos: 'Porównaj 3 loga',
+    logo_sheet_title: 'Propozycje logo (styl NO4 / Kuba Jankowiak)',
     nav_work: 'Projekty',
+    nav_studios: 'Studia',
+    nav_gallery: 'Zdjęcia',
     nav_about: 'O mnie',
-    nav_cv: 'Doświadczenie',
     nav_contact: 'Kontakt',
-    hero_cta_work: 'Zobacz projekty ↓',
-    stat_stage_kicker: '01 // SCENA STADIONOWA',
-    stat_stage_sub: 'PGE Narodowy · Stadion Śląski',
-    stat_music_kicker: '02 // MUZYKALNOŚĆ',
-    stat_music_title: 'Szkoła muzyczna',
-    stat_music_sub: 'Skrzypce · Śpiew · Rytm',
-    stat_set_kicker: '03 // GOTOWA NA PLAN',
-    stat_set_title: 'Angielski C2 & Kat. B',
-    stat_set_sub: 'Liceum w USA · Poznań / WAW',
-    work_eyebrow: '01 // PORTFOLIO',
     work_title: 'Wybrane projekty',
+    studios_title: 'Studia i grupy',
+    gallery_title: 'Zdjęcia',
     filter_all: 'Wszystkie',
-    filter_stage: 'Scena & Koncerty',
-    filter_original: 'Autorskie & Wideo',
-    filter_training: 'Formacje & Studia',
-    about_eyebrow: '02 // O MNIE',
-    about_title: 'Od muzyki na scenę',
-    cv_eyebrow: '03 // CV',
-    cv_title: 'Doświadczenie',
-    collab_title: 'Wybrane współprace',
-    collab_artists: 'Artyści',
-    collab_studios: 'Studia & Formacje',
-    collab_venues: 'Sceny & Lokacje',
-    contact_eyebrow: '04 // BOOKING',
-    contact_title: 'Porozmawiajmy o projekcie',
+    filter_stage: 'Scena & Ruch',
+    filter_editorial: 'Editorial',
+    filter_casting: 'Casting',
+    about_title: 'O mnie',
+    contact_title: 'Kontakt',
     copy_email: 'Kopiuj',
-    copied_email: 'Skopiowano!',
+    copied_email: 'Skopiowano',
     form_name: 'Imię / Nazwa',
     form_email: 'E-mail',
     form_message: 'Wiadomość',
-    form_submit: 'Wyślij wiadomość',
-    form_mailto_note: 'Otwieram program pocztowy z gotową wiadomością.',
-    form_sent: 'Dziękujemy! Wiadomość została wysłana.',
-    form_error: 'Nie udało się wysłać formularza. Napisz proszę bezpośrednio na e-mail powyżej.',
+    form_submit: 'Wyślij',
+    form_mailto_note: 'Otwieram program pocztowy.',
+    form_sent: 'Wiadomość została wysłana.',
+    form_error: 'Nie udało się wysłać formularza. Napisz bezpośrednio na e-mail.',
     footer_cms: 'Panel CMS',
-    back_to_top: 'Do góry ↑',
+    back_to_top: '↑',
     watch_on_yt: 'Obejrzyj na YouTube ↗',
-    open_link: 'Zobacz link ↗',
-    placeholder_note_hero: 'Zdjęcie główne',
-    placeholder_note_about: 'Portret',
-    placeholder_hint: 'Panel CMS',
+    select_logo: 'Ustaw w nagłówku',
+    selected_logo: 'Aktywne',
   },
   en: {
-    theme_bar_label: 'Look preview:',
-    theme_street: '01 · Kinetic Bento (Burgundy)',
-    theme_retro: '02 · Analog Zine (Sepia 35mm)',
-    theme_mono: '03 · Black & White (B&W)',
-    hero_badge_right: 'STAGE · MOVEMENT · CAMERA',
+    bar_theme: 'Theme:',
+    theme_cinema: '01 · Burgundy',
+    theme_vhs: '02 · VHS',
+    theme_mono: '03 · B&W',
+    bar_logo: 'Logo:',
+    bar_compare_logos: 'Compare 3 logos',
+    logo_sheet_title: 'Logo Proposals (NO4 / Kuba Jankowiak style)',
     nav_work: 'Work',
+    nav_studios: 'Studios',
+    nav_gallery: 'Photos',
     nav_about: 'About',
-    nav_cv: 'Credits',
     nav_contact: 'Contact',
-    hero_cta_work: 'Selected Work ↓',
-    stat_stage_kicker: '01 // STADIUM STAGE',
-    stat_stage_sub: 'PGE Narodowy · Silesian Stadium',
-    stat_music_kicker: '02 // MUSIC BACKGROUND',
-    stat_music_title: 'Music School',
-    stat_music_sub: 'Violin · Vocals · Timing',
-    stat_set_kicker: '03 // SET-READY',
-    stat_set_title: 'Bilingual EN & Driver',
-    stat_set_sub: 'US High School · Poznań / WAW',
-    work_eyebrow: '01 // PORTFOLIO',
-    work_title: 'Selected Works',
+    work_title: 'Selected Work',
+    studios_title: 'Studios & Groups',
+    gallery_title: 'Photos',
     filter_all: 'All',
-    filter_stage: 'Stage & Concerts',
-    filter_original: 'Original & Video',
-    filter_training: 'Collectives & Studios',
-    about_eyebrow: '02 // ABOUT',
-    about_title: 'Rooted in music, built for the stage',
-    cv_eyebrow: '03 // CREDITS',
-    cv_title: 'Experience',
-    collab_title: 'Worked With',
-    collab_artists: 'Artists',
-    collab_studios: 'Studios & Collectives',
-    collab_venues: 'Venues & Locations',
-    contact_eyebrow: '04 // BOOKING',
-    contact_title: 'Get in touch',
+    filter_stage: 'Stage & Motion',
+    filter_editorial: 'Editorial',
+    filter_casting: 'Casting',
+    about_title: 'About',
+    contact_title: 'Contact',
     copy_email: 'Copy',
-    copied_email: 'Copied!',
+    copied_email: 'Copied',
     form_name: 'Name',
     form_email: 'Email',
     form_message: 'Message',
-    form_submit: 'Send Message',
-    form_mailto_note: 'Opening your email app with the pre-filled message.',
-    form_sent: 'Thank you! Your message has been sent.',
-    form_error: 'Could not send form. Please write directly to the email above.',
+    form_submit: 'Send',
+    form_mailto_note: 'Opening your email app.',
+    form_sent: 'Message sent.',
+    form_error: 'Could not send form. Please write directly to the email.',
     footer_cms: 'CMS Editor',
-    back_to_top: 'Back to top ↑',
+    back_to_top: '↑',
     watch_on_yt: 'Watch on YouTube ↗',
-    open_link: 'Open link ↗',
-    placeholder_note_hero: 'Main Portrait',
-    placeholder_note_about: 'Editorial Portrait',
-    placeholder_hint: 'CMS Editor',
+    select_logo: 'Use in header',
+    selected_logo: 'Active',
   },
 };
 
-const VALID_THEMES = ['street', 'retro', 'mono'];
+const LOGO_SPECS = [
+  {
+    id: 'cut-a',
+    title_pl: 'A · Cut A (Geometryczne A)',
+    title_en: 'A · Cut A (Geometric A)',
+    desc_pl: 'Czyste, mocne A z jednym skośnym cięciem — od razu czytelne jako Agatka, z ruchem w jednym geście.',
+    desc_en: 'Bold modernist A with a single diagonal cut — immediately legible with a subtle motion slant.',
+    viewBox: '0 0 36 32',
+    shapes: [
+      { tag: 'path', fill: 'currentColor', d: 'M18 2 L32 30 H24.8 L18 15.2 L11.2 30 H4 Z' },
+      { tag: 'path', cls: 'logo-accent', d: 'M12 22.8 L24 18.8 V24 L12 28 Z' },
+    ],
+  },
+  {
+    id: 'block-ab',
+    title_pl: 'B · Block AB (Zwarty monogram)',
+    title_en: 'B · Block AB (Solid Monogram)',
+    desc_pl: 'Dwie ciężkie bryły A i B na jednej siatce plus punkt akcentowy — styl modernistycznego stempla.',
+    desc_en: 'Tight geometric A and B locked onto one Swiss grid with a crisp accent square.',
+    viewBox: '0 0 52 32',
+    shapes: [
+      { tag: 'path', fill: 'currentColor', fillRule: 'evenodd', d: 'M2 29 L11.5 3 H19.2 V29 H13.6 V23.4 H8.2 L6.2 29 Z M10 18.6 H13.6 V10.8 Z' },
+      { tag: 'path', fill: 'currentColor', fillRule: 'evenodd', d: 'M22 3 H33.4 C39 3 42 5.9 42 9.8 C42 12.6 40.3 14.5 37.6 15.1 C41 15.8 43.4 18.2 43.4 21.8 C43.4 26.3 40.1 29 33.8 29 H22 Z M27.5 7.9 V13.1 H32.6 C35 13.1 36.2 12.1 36.2 10.5 C36.2 8.9 35 7.9 32.6 7.9 Z M27.5 17.8 V24.1 H33.4 C36 24.1 37.5 22.9 37.5 21 C37.5 19.1 36 17.8 33.4 17.8 Z' },
+      { tag: 'rect', cls: 'logo-accent', x: '45.5', y: '23.5', width: '5', height: '5.5' },
+    ],
+  },
+  {
+    id: 'sign-ab',
+    title_pl: 'C · A/B Sign (Znak jak NO4)',
+    title_en: 'C · A/B Sign (NO4-style Mark)',
+    desc_pl: 'Minimalistyczny typograficzny zapis A/B w ostrym narożnym kadrze — najbliżej czystej formy NO4.',
+    desc_en: 'Minimal typographic A/B inside an open crop bracket — closest to classic NO4 signage.',
+    viewBox: '0 0 58 32',
+    shapes: [
+      { tag: 'path', fill: 'currentColor', d: 'M1 10 V1 H10 V3.4 H3.4 V10 Z' },
+      { tag: 'path', fill: 'currentColor', d: 'M57 22 V31 H48 V28.6 H54.6 V22 Z' },
+      { tag: 'path', fill: 'currentColor', fillRule: 'evenodd', d: 'M9 24.5 L15.5 7.5 H20.2 L26.7 24.5 H22 L20.7 20.6 H14.8 L13.5 24.5 Z M16 17.1 H19.5 L17.8 11.7 Z' },
+      { tag: 'path', cls: 'logo-accent', d: 'M27.2 25.5 L33.5 6.5 H37 L30.7 25.5 Z' },
+      { tag: 'path', fill: 'currentColor', fillRule: 'evenodd', d: 'M37.5 7.5 H45.8 C49.6 7.5 51.8 9.4 51.8 12.1 C51.8 14 50.6 15.2 48.8 15.6 C51.1 16.1 52.6 17.7 52.6 20 C52.6 23 50.3 24.5 46 24.5 H37.5 Z M41.5 10.8 V14.4 H45.2 C46.8 14.4 47.6 13.7 47.6 12.6 C47.6 11.5 46.8 10.8 45.2 10.8 Z M41.5 17.4 V21.2 H45.6 C47.5 21.2 48.4 20.4 48.4 19.3 C48.4 18.1 47.5 17.4 45.6 17.4 Z' },
+    ],
+  },
+];
 
-function getInitialTheme() {
-  const urlTheme = new URLSearchParams(window.location.search).get('theme');
-  if (urlTheme && VALID_THEMES.includes(urlTheme)) return urlTheme;
-  const saved = localStorage.getItem('portfolio_theme');
-  if (saved && VALID_THEMES.includes(saved)) return saved;
-  return 'street';
+const VALID_THEMES = ['cinema', 'vhs', 'mono'];
+const VALID_LOGOS = ['cut-a', 'block-ab', 'sign-ab'];
+
+function getInitialParam(name, validList, fallback) {
+  const fromUrl = new URLSearchParams(window.location.search).get(name);
+  if (fromUrl && validList.includes(fromUrl)) return fromUrl;
+  const saved = localStorage.getItem(`portfolio_${name}`);
+  if (saved && validList.includes(saved)) return saved;
+  return fallback;
 }
 
-let state = {
+const state = {
   lang: localStorage.getItem('portfolio_lang') === 'en' ? 'en' : 'pl',
-  theme: getInitialTheme(),
-  filter: 'all',
+  theme: getInitialParam('theme', VALID_THEMES, 'cinema'),
+  logo: getInitialParam('logo', VALID_LOGOS, 'cut-a'),
+  galleryFilter: 'all',
   data: null,
 };
-
-function applyTheme(theme) {
-  state.theme = VALID_THEMES.includes(theme) ? theme : 'street';
-  document.documentElement.setAttribute('data-theme', state.theme);
-  localStorage.setItem('portfolio_theme', state.theme);
-  const url = new URL(window.location.href);
-  url.searchParams.set('theme', state.theme);
-  window.history.replaceState({}, '', url);
-  document.querySelectorAll('.theme-pill').forEach((pill) => {
-    pill.classList.toggle('is-active', pill.dataset.themeTarget === state.theme);
-  });
-}
 
 function resolveAssetPath(path) {
   if (!path) return '';
   if (/^(https?:|data:image\/)/i.test(path)) return path;
-  const clean = path.replace(/^\/+/, '');
-  return `./${clean}`;
+  return `./${path.replace(/^\/+/, '')}`;
 }
 
 function extractYouTubeId(url) {
@@ -148,81 +150,58 @@ function extractYouTubeId(url) {
 }
 
 function pick(obj, key) {
-  const localized = obj[`${key}_${state.lang}`];
-  if (localized !== undefined) return localized;
-  return obj[key] ?? '';
+  const loc = obj[`${key}_${state.lang}`];
+  return loc !== undefined ? loc : (obj[key] ?? '');
 }
 
-function createPlaceholder(title, subtitle, kicker, note) {
-  const box = document.createElement('div');
-  box.className = 'editorial-placeholder';
-
-  const top = document.createElement('div');
-  top.className = 'placeholder-top';
-  const k = document.createElement('span');
-  k.textContent = kicker || 'PORTFOLIO';
-  const y = document.createElement('span');
-  y.textContent = state.data?.profile?.monogram || 'AB';
-  top.append(k, y);
-
-  const center = document.createElement('div');
-  center.className = 'placeholder-center';
-  const mono = document.createElement('div');
-  mono.className = 'placeholder-monogram';
-  mono.textContent = title || 'AB';
-  const sub = document.createElement('div');
-  sub.className = 'placeholder-sub';
-  sub.textContent = subtitle || '';
-  center.append(mono, sub);
-
-  const bottom = document.createElement('div');
-  bottom.className = 'placeholder-bottom';
-  const b1 = document.createElement('span');
-  b1.textContent = note || '';
-  const b2 = document.createElement('span');
-  b2.textContent = UI_STRINGS[state.lang].placeholder_hint;
-  bottom.append(b1, b2);
-
-  box.append(top, center, bottom);
-  return box;
+function createLogoSvg(logoId) {
+  const spec = LOGO_SPECS.find((s) => s.id === logoId) || LOGO_SPECS[0];
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', spec.viewBox);
+  svg.setAttribute('aria-hidden', 'true');
+  spec.shapes.forEach((shape) => {
+    const el = document.createElementNS(ns, shape.tag);
+    if (shape.fill) el.setAttribute('fill', shape.fill);
+    if (shape.fillRule) el.setAttribute('fill-rule', shape.fillRule);
+    if (shape.cls) el.setAttribute('class', shape.cls);
+    if (shape.d) el.setAttribute('d', shape.d);
+    if (shape.x) el.setAttribute('x', shape.x);
+    if (shape.y) el.setAttribute('y', shape.y);
+    if (shape.width) el.setAttribute('width', shape.width);
+    if (shape.height) el.setAttribute('height', shape.height);
+    svg.appendChild(el);
+  });
+  return svg;
 }
 
-function renderMediaSlot(container, imagePath, altText, fallbackMeta, ytFallbackId = '') {
-  container.innerHTML = '';
-  const resolved = resolveAssetPath(imagePath);
-  if (resolved) {
-    const img = document.createElement('img');
-    img.src = resolved;
-    img.alt = altText;
-    img.loading = 'lazy';
-    img.addEventListener('error', () => {
-      if (ytFallbackId && !img.dataset.triedHq) {
-        img.dataset.triedHq = '1';
-        img.classList.add('is-letterboxed');
-        img.src = `https://i.ytimg.com/vi/${ytFallbackId}/hqdefault.jpg`;
-        return;
-      }
-      container.innerHTML = '';
-      container.appendChild(
-        createPlaceholder(fallbackMeta.title, fallbackMeta.subtitle, fallbackMeta.kicker, fallbackMeta.note)
-      );
-    });
-    container.appendChild(img);
-  } else {
-    container.appendChild(
-      createPlaceholder(fallbackMeta.title, fallbackMeta.subtitle, fallbackMeta.kicker, fallbackMeta.note)
-    );
-  }
+function applyTheme(theme) {
+  state.theme = VALID_THEMES.includes(theme) ? theme : 'cinema';
+  document.documentElement.setAttribute('data-theme', state.theme);
+  localStorage.setItem('portfolio_theme', state.theme);
+  const url = new URL(window.location.href);
+  url.searchParams.set('theme', state.theme);
+  window.history.replaceState({}, '', url);
+  document.querySelectorAll('[data-theme-target]').forEach((btn) => {
+    btn.classList.toggle('is-active', btn.dataset.themeTarget === state.theme);
+  });
 }
 
-function getBentoSpanClass(index, total) {
-  if (total === 1) return 'span-6';
-  if (total === 2) return 'span-3';
-  if (total >= 7) {
-    if (index === 0) return 'span-4';
-    if (index >= 5) return 'span-3';
-  }
-  return '';
+function applyLogo(logoId) {
+  state.logo = VALID_LOGOS.includes(logoId) ? logoId : 'cut-a';
+  document.documentElement.setAttribute('data-logo', state.logo);
+  localStorage.setItem('portfolio_logo', state.logo);
+  const url = new URL(window.location.href);
+  url.searchParams.set('logo', state.logo);
+  window.history.replaceState({}, '', url);
+
+  const host = document.getElementById('brand-logo-host');
+  host.innerHTML = '';
+  host.appendChild(createLogoSvg(state.logo));
+
+  document.querySelectorAll('[data-logo-target]').forEach((btn) => {
+    btn.classList.toggle('is-active', btn.dataset.logoTarget === state.logo);
+  });
 }
 
 function renderStaticI18n() {
@@ -239,232 +218,247 @@ function renderStaticI18n() {
 
 function renderHero() {
   const p = state.data.profile;
-  const dict = UI_STRINGS[state.lang];
   document.getElementById('brand-name').textContent = p.name;
   document.getElementById('footer-name').textContent = p.name;
   document.getElementById('hero-name').textContent = p.name;
   document.getElementById('hero-location').textContent = pick(p, 'location');
   document.getElementById('hero-tagline').textContent = pick(p, 'tagline');
-  document.getElementById('hero-statement').textContent = pick(p, 'statement');
   document.getElementById('hero-reel-label').textContent = pick(p, 'showreel_label');
-  document.getElementById('hero-caption').textContent = pick(p, 'hero_caption');
 
-  renderMediaSlot(
-    document.getElementById('hero-media-slot'),
-    p.hero_image,
-    p.name,
-    {
-      title: p.monogram || 'AB',
-      subtitle: pick(p, 'tagline'),
-      kicker: pick(p, 'location'),
-      note: dict.placeholder_note_hero,
-    }
-  );
+  const slot = document.getElementById('hero-media-slot');
+  slot.innerHTML = '';
+  if (p.hero_image) {
+    const img = document.createElement('img');
+    img.src = resolveAssetPath(p.hero_image);
+    img.alt = p.name;
+    slot.appendChild(img);
+  }
 }
 
-function renderWorks() {
-  const grid = document.getElementById('works-grid');
+function renderProjects() {
+  const grid = document.getElementById('projects-grid');
   grid.innerHTML = '';
-  const items = state.data.projects.filter(
-    (item) => state.filter === 'all' || item.category === state.filter
-  );
+  const items = state.data.projects || [];
+  document.getElementById('work-counter').textContent = String(items.length).padStart(2, '0');
 
   items.forEach((proj, idx) => {
     const card = document.createElement('button');
     card.type = 'button';
-    const spanClass = getBentoSpanClass(idx, items.length);
-    card.className = spanClass ? `work-card ${spanClass}` : 'work-card';
+    card.className = idx === 0 ? 'project-card is-lead' : 'project-card';
     card.addEventListener('click', () => openProjectModal(proj));
 
-    const thumb = document.createElement('div');
-    thumb.className = proj.image_fit === 'contain' ? 'work-thumb is-contain' : 'work-thumb';
+    const media = document.createElement('div');
+    media.className = proj.image_fit === 'contain' ? 'project-media is-contain' : 'project-media';
 
     const ytId = extractYouTubeId(proj.youtube_url);
-    const imgSrc = proj.image
+    const src = proj.image
       ? resolveAssetPath(proj.image)
       : ytId
         ? `https://i.ytimg.com/vi/${ytId}/maxresdefault.jpg`
         : '';
 
-    renderMediaSlot(
-      thumb,
-      imgSrc,
-      proj.title,
-      {
-        title: proj.title,
-        subtitle: pick(proj, 'subtitle'),
-        kicker: proj.year,
-        note: pick(proj, 'context'),
-      },
-      proj.image ? '' : ytId
-    );
-
-    if (ytId) {
-      const badge = document.createElement('span');
-      badge.className = 'work-badge';
-      badge.textContent = 'REC ● VIDEO';
-      thumb.appendChild(badge);
+    if (src) {
+      const img = document.createElement('img');
+      img.src = src;
+      img.alt = proj.title;
+      img.loading = idx === 0 ? 'eager' : 'lazy';
+      img.addEventListener('error', () => {
+        if (ytId && !img.dataset.triedHq) {
+          img.dataset.triedHq = '1';
+          img.src = `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg`;
+        }
+      });
+      media.appendChild(img);
     }
 
-    const body = document.createElement('div');
-    body.className = 'work-meta-body';
+    if (ytId) {
+      const tag = document.createElement('span');
+      tag.className = 'video-tag';
+      tag.textContent = '▶ Video';
+      media.appendChild(tag);
+    }
 
-    const kicker = document.createElement('span');
-    kicker.className = 'work-kicker';
-    kicker.textContent = `${proj.year} // ${pick(proj, 'context')}`;
+    const top = document.createElement('div');
+    top.className = 'project-top-line';
 
     const title = document.createElement('h3');
-    title.className = 'work-title';
+    title.className = 'project-title';
     title.textContent = proj.title;
 
+    const year = document.createElement('span');
+    year.className = 'project-year';
+    year.textContent = proj.year;
+
+    top.append(title, year);
+
     const sub = document.createElement('p');
-    sub.className = 'work-subtitle';
-    sub.textContent = pick(proj, 'subtitle');
+    sub.className = 'project-sub';
+    sub.textContent = `${pick(proj, 'role')} · ${pick(proj, 'context')}`;
 
-    const role = document.createElement('div');
-    role.className = 'work-role';
-    role.textContent = pick(proj, 'role');
-
-    body.append(kicker, title, sub, role);
-    card.append(thumb, body);
+    card.append(media, top, sub);
     grid.appendChild(card);
   });
 }
 
-function renderAboutAndCV() {
-  const a = state.data.about;
-  const p = state.data.profile;
-  const dict = UI_STRINGS[state.lang];
+function renderStudios() {
+  const grid = document.getElementById('studios-grid');
+  grid.innerHTML = '';
+  (state.data.studios || []).forEach((st) => {
+    const card = document.createElement('div');
+    card.className = 'studio-item';
 
-  renderMediaSlot(
-    document.getElementById('about-media-slot'),
-    a.portrait_image,
-    p.name,
-    {
-      title: p.name,
-      subtitle: pick(p, 'location'),
-      kicker: 'BIO // CV',
-      note: dict.placeholder_note_about,
+    const stage = document.createElement('div');
+    stage.className = 'studio-logo-stage';
+    if (st.logo) {
+      const img = document.createElement('img');
+      img.className = 'studio-logo-img';
+      img.src = resolveAssetPath(st.logo);
+      img.alt = st.name;
+      img.dataset.surface = st.logo_surface || 'dark';
+      img.loading = 'lazy';
+      stage.appendChild(img);
     }
+
+    const meta = document.createElement('div');
+    meta.className = 'studio-meta';
+
+    const name = document.createElement('h3');
+    name.className = 'studio-name';
+    name.textContent = st.name;
+
+    const role = document.createElement('p');
+    role.className = 'studio-role';
+    role.textContent = pick(st, 'role');
+
+    const sub = document.createElement('p');
+    sub.className = 'studio-sub';
+    sub.textContent = `${pick(st, 'city')} · ${st.years}`;
+
+    meta.append(name, role, sub);
+    card.append(stage, meta);
+    grid.appendChild(card);
+  });
+}
+
+function renderGallery() {
+  const grid = document.getElementById('gallery-grid');
+  grid.innerHTML = '';
+  const items = (state.data.gallery || []).filter(
+    (g) => state.galleryFilter === 'all' || g.tag === state.galleryFilter
   );
 
-  document.getElementById('about-lead').textContent = pick(a, 'lead');
+  items.forEach((item, idx) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    const isLandscape = item.src.includes('dance-led-2') || item.src.includes('dance-led-3');
+    btn.className = isLandscape ? 'gallery-item is-wide' : 'gallery-item';
+    btn.addEventListener('click', () => openLightbox(item));
 
-  const bodyEl = document.getElementById('about-body');
-  bodyEl.innerHTML = '';
-  pick(a, 'body')
-    .split(/\n\s*\n/)
-    .forEach((paragraph) => {
-      const pEl = document.createElement('p');
-      pEl.textContent = paragraph.trim();
-      bodyEl.appendChild(pEl);
-    });
+    const img = document.createElement('img');
+    img.src = resolveAssetPath(item.src);
+    img.alt = pick(item, 'caption') || state.data.profile.name;
+    img.loading = 'lazy';
 
-  const factsEl = document.getElementById('casting-facts');
-  factsEl.innerHTML = '';
-  a.casting_facts.forEach((fact) => {
-    const cell = document.createElement('div');
-    cell.className = 'fact-cell';
-    const label = document.createElement('div');
-    label.className = 'fact-label';
-    label.textContent = pick(fact, 'label');
-    const val = document.createElement('div');
-    val.className = 'fact-value';
-    val.textContent = pick(fact, 'value');
-    cell.append(label, val);
-    factsEl.appendChild(cell);
+    const frameId = document.createElement('span');
+    frameId.className = 'gallery-frame-id';
+    frameId.textContent = `#${String(idx + 1).padStart(2, '0')}`;
+
+    btn.append(img, frameId);
+    grid.appendChild(btn);
   });
+}
 
-  const skillsEl = document.getElementById('skills-grid');
-  skillsEl.innerHTML = '';
-  state.data.skills.forEach((skill) => {
-    const card = document.createElement('div');
-    card.className = 'skill-card';
-    const t = document.createElement('h3');
-    t.className = 'skill-title';
-    t.textContent = pick(skill, 'title');
-    const d = document.createElement('p');
-    d.className = 'skill-detail';
-    d.textContent = pick(skill, 'detail');
-    card.append(t, d);
-    skillsEl.appendChild(card);
-  });
-
-  const logosStrip = document.getElementById('logos-strip');
-  if (logosStrip) {
-    logosStrip.innerHTML = '';
-    const badges = [
-      { wordmark: 'Dawid Podsiadło', sub: 'Obrotowy Tour 2026', italic: false },
-      { wordmark: 'Twój, Dawid', sub: 'Live Stage', italic: true },
-      { wordmark: 'BAZA · Legion', sub: 'Warszawa', italic: false },
-      { wordmark: 'DANCE.LAB', sub: 'Poznań · Instructor', italic: false },
-      { wordmark: 'Czeba Się Wyluzować', sub: 'Poznań', italic: true },
-      { wordmark: 'Closed Training Group', sub: 'Seasons 4–6', italic: false },
-    ];
-    badges.forEach((b) => {
-      const tile = document.createElement('div');
-      tile.className = 'logo-tile';
-      const w = document.createElement('div');
-      w.className = b.italic ? 'logo-wordmark is-italic' : 'logo-wordmark';
-      w.textContent = b.wordmark;
-      const s = document.createElement('div');
-      s.className = 'logo-sub';
-      s.textContent = b.sub;
-      tile.append(w, s);
-      logosStrip.appendChild(tile);
-    });
+function renderAbout() {
+  const a = state.data.about;
+  const slot = document.getElementById('about-media-slot');
+  slot.innerHTML = '';
+  if (a.portrait_image) {
+    const img = document.createElement('img');
+    img.src = resolveAssetPath(a.portrait_image);
+    img.alt = state.data.profile.name;
+    img.loading = 'lazy';
+    slot.appendChild(img);
   }
 
-  const collabEl = document.getElementById('collab-grid');
-  collabEl.innerHTML = '';
-  const c = state.data.collaborations;
-  const cols = [
-    { title: dict.collab_artists, items: pick(c, 'artists') },
-    { title: dict.collab_studios, items: pick(c, 'studios') },
-    { title: dict.collab_venues, items: pick(c, 'venues') },
-  ];
-  cols.forEach((col) => {
-    const wrap = document.createElement('div');
-    wrap.className = 'collab-col';
-    const h = document.createElement('h4');
-    h.textContent = col.title;
-    const ul = document.createElement('ul');
-    ul.className = 'collab-list';
-    col.items.forEach((item) => {
-      const li = document.createElement('li');
-      li.textContent = item;
-      ul.appendChild(li);
-    });
-    wrap.append(h, ul);
-    collabEl.appendChild(wrap);
+  document.getElementById('about-bio').textContent = pick(a, 'bio');
+
+  const list = document.getElementById('facts-list');
+  list.innerHTML = '';
+  (a.facts || []).forEach((f) => {
+    const row = document.createElement('div');
+    row.className = 'fact-row';
+    const dt = document.createElement('dt');
+    dt.textContent = pick(f, 'label');
+    const dd = document.createElement('dd');
+    dd.textContent = pick(f, 'value');
+    row.append(dt, dd);
+    list.appendChild(row);
   });
 }
 
 function renderContact() {
   const ct = state.data.contact;
-  document.getElementById('contact-note').textContent = pick(ct, 'note');
+  const email = document.getElementById('contact-email-link');
+  email.textContent = ct.email;
+  email.href = `mailto:${ct.email}`;
 
-  const emailLink = document.getElementById('contact-email-link');
-  emailLink.textContent = ct.email;
-  emailLink.href = `mailto:${ct.email}`;
+  const ig = document.getElementById('contact-ig-link');
+  ig.textContent = ct.instagram_handle;
+  ig.href = ct.instagram_url;
 
-  const igLink = document.getElementById('contact-ig-link');
-  igLink.textContent = ct.instagram_handle;
-  igLink.href = ct.instagram_url;
-
-  const ytLink = document.getElementById('contact-yt-link');
-  ytLink.textContent = ct.youtube_handle;
-  ytLink.href = ct.youtube_url;
+  const yt = document.getElementById('contact-yt-link');
+  yt.textContent = ct.youtube_handle;
+  yt.href = ct.youtube_url;
 
   document.getElementById('footer-ig').href = ct.instagram_url;
   document.getElementById('footer-yt').href = ct.youtube_url;
   document.getElementById('footer-year').textContent = String(new Date().getFullYear());
 }
 
+function renderLogoSheet() {
+  const grid = document.getElementById('logo-sheet-grid');
+  const dict = UI_STRINGS[state.lang];
+  grid.innerHTML = '';
+
+  LOGO_SPECS.forEach((spec) => {
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = spec.id === state.logo ? 'logo-option-card is-selected' : 'logo-option-card';
+    card.addEventListener('click', () => {
+      applyLogo(spec.id);
+      renderLogoSheet();
+    });
+
+    const darkBox = document.createElement('div');
+    darkBox.className = 'logo-specimen-dark';
+    darkBox.appendChild(createLogoSvg(spec.id));
+
+    const lightBox = document.createElement('div');
+    lightBox.className = 'logo-specimen-light';
+    lightBox.appendChild(createLogoSvg(spec.id));
+
+    const title = document.createElement('h4');
+    title.className = 'logo-option-title';
+    title.textContent = pick(spec, 'title');
+
+    const desc = document.createElement('p');
+    desc.className = 'logo-option-desc';
+    desc.textContent = pick(spec, 'desc');
+
+    const badge = document.createElement('span');
+    badge.className = 'btn btn-ghost';
+    badge.style.padding = '0.45rem 0.9rem';
+    badge.style.fontSize = '0.68rem';
+    badge.textContent = spec.id === state.logo ? dict.selected_logo : dict.select_logo;
+
+    card.append(darkBox, lightBox, title, desc, badge);
+    grid.appendChild(card);
+  });
+}
+
 function openProjectModal(proj) {
   const modal = document.getElementById('project-modal');
   const media = document.getElementById('modal-media');
-  const dict = UI_STRINGS[state.lang];
   media.innerHTML = '';
 
   const ytId = extractYouTubeId(proj.youtube_url);
@@ -476,66 +470,74 @@ function openProjectModal(proj) {
     iframe.referrerPolicy = 'strict-origin-when-cross-origin';
     iframe.allowFullscreen = true;
     media.appendChild(iframe);
-  } else {
-    renderMediaSlot(media, proj.image, proj.title, {
-      title: proj.title,
-      subtitle: pick(proj, 'subtitle'),
-      kicker: proj.year,
-      note: pick(proj, 'context'),
-    });
+  } else if (proj.image) {
+    const img = document.createElement('img');
+    img.src = resolveAssetPath(proj.image);
+    img.alt = proj.title;
+    media.appendChild(img);
   }
 
-  document.getElementById('modal-bar-label').textContent = `${proj.year} // ${proj.title}`;
-  document.getElementById('modal-meta').textContent = `${proj.year} // ${pick(proj, 'context')}`;
+  document.getElementById('modal-bar-label').textContent = `${proj.year} · ${proj.title}`;
   document.getElementById('modal-title').textContent = proj.title;
-  document.getElementById('modal-role').textContent = pick(proj, 'role');
+  document.getElementById('modal-meta').textContent = `${pick(proj, 'role')} · ${pick(proj, 'context')}`;
   document.getElementById('modal-desc').textContent = pick(proj, 'description');
-  document.getElementById('modal-credits').textContent = pick(proj, 'credits');
 
   const actions = document.getElementById('modal-actions');
   actions.innerHTML = '';
   if (proj.youtube_url) {
-    const ytBtn = document.createElement('a');
-    ytBtn.href = proj.youtube_url;
-    ytBtn.target = '_blank';
-    ytBtn.rel = 'noopener noreferrer';
-    ytBtn.className = 'btn btn-crimson';
-    ytBtn.textContent = dict.watch_on_yt;
-    actions.appendChild(ytBtn);
-  } else if (proj.external_url) {
-    const extBtn = document.createElement('a');
-    extBtn.href = proj.external_url;
-    extBtn.target = '_blank';
-    extBtn.rel = 'noopener noreferrer';
-    extBtn.className = 'btn btn-crimson';
-    extBtn.textContent = dict.open_link;
-    actions.appendChild(extBtn);
+    const a = document.createElement('a');
+    a.href = proj.youtube_url;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.className = 'btn btn-primary';
+    a.textContent = UI_STRINGS[state.lang].watch_on_yt;
+    actions.appendChild(a);
   }
 
   modal.hidden = false;
   document.body.style.overflow = 'hidden';
 }
 
-function closeProjectModal() {
-  const modal = document.getElementById('project-modal');
-  modal.hidden = true;
+function openLightbox(item) {
+  const modal = document.getElementById('lightbox-modal');
+  document.getElementById('lightbox-img').src = resolveAssetPath(item.src);
+  document.getElementById('lightbox-img').alt = pick(item, 'caption');
+  document.getElementById('lightbox-caption').textContent = pick(item, 'caption');
+  modal.hidden = false;
+  document.body.style.overflow = 'hidden';
+}
+
+function closeAllModals() {
+  document.getElementById('project-modal').hidden = true;
   document.getElementById('modal-media').innerHTML = '';
+  document.getElementById('lightbox-modal').hidden = true;
+  document.getElementById('logo-sheet-modal').hidden = true;
   document.body.style.overflow = '';
 }
 
 function renderAll() {
   renderStaticI18n();
   renderHero();
-  renderWorks();
-  renderAboutAndCV();
+  renderProjects();
+  renderStudios();
+  renderGallery();
+  renderAbout();
   renderContact();
 }
 
 function setupEvents() {
-  document.querySelectorAll('.theme-pill').forEach((pill) => {
-    pill.addEventListener('click', () => {
-      applyTheme(pill.dataset.themeTarget);
-    });
+  document.querySelectorAll('[data-theme-target]').forEach((btn) => {
+    btn.addEventListener('click', () => applyTheme(btn.dataset.themeTarget));
+  });
+
+  document.querySelectorAll('[data-logo-target]').forEach((btn) => {
+    btn.addEventListener('click', () => applyLogo(btn.dataset.logoTarget));
+  });
+
+  document.getElementById('open-logo-sheet-btn').addEventListener('click', () => {
+    renderLogoSheet();
+    document.getElementById('logo-sheet-modal').hidden = false;
+    document.body.style.overflow = 'hidden';
   });
 
   document.querySelectorAll('.lang-btn').forEach((btn) => {
@@ -546,13 +548,13 @@ function setupEvents() {
     });
   });
 
-  document.querySelectorAll('.filter-btn').forEach((btn) => {
+  document.querySelectorAll('[data-gallery-filter]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      state.filter = btn.dataset.filter;
-      document.querySelectorAll('.filter-btn').forEach((b) =>
+      state.galleryFilter = btn.dataset.galleryFilter;
+      document.querySelectorAll('[data-gallery-filter]').forEach((b) =>
         b.classList.toggle('is-active', b === btn)
       );
-      renderWorks();
+      renderGallery();
     });
   });
 
@@ -571,18 +573,22 @@ function setupEvents() {
   });
 
   document.getElementById('hero-reel-btn').addEventListener('click', () => {
-    const goldwing = state.data.projects.find((p) => p.youtube_url) || state.data.projects[0];
-    if (goldwing) openProjectModal(goldwing);
+    const videoProj = state.data.projects.find((p) => p.youtube_url) || state.data.projects[0];
+    if (videoProj) openProjectModal(videoProj);
   });
 
-  document.getElementById('modal-close').addEventListener('click', closeProjectModal);
-  document.getElementById('project-modal').addEventListener('click', (e) => {
-    if (e.target.id === 'project-modal') closeProjectModal();
+  ['modal-close', 'lightbox-close', 'logo-sheet-close'].forEach((id) => {
+    document.getElementById(id).addEventListener('click', closeAllModals);
   });
+
+  ['project-modal', 'lightbox-modal', 'logo-sheet-modal'].forEach((id) => {
+    document.getElementById(id).addEventListener('click', (e) => {
+      if (e.target.id === id) closeAllModals();
+    });
+  });
+
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !document.getElementById('project-modal').hidden) {
-      closeProjectModal();
-    }
+    if (e.key === 'Escape') closeAllModals();
   });
 
   document.getElementById('copy-email-btn').addEventListener('click', async () => {
@@ -593,7 +599,7 @@ function setupEvents() {
       btn.textContent = UI_STRINGS[state.lang].copied_email;
       setTimeout(() => {
         btn.textContent = UI_STRINGS[state.lang].copy_email;
-      }, 1800);
+      }, 1600);
     } catch {
       window.location.href = `mailto:${email}`;
     }
@@ -605,25 +611,19 @@ function setupEvents() {
     const status = document.getElementById('form-status');
     const dict = UI_STRINGS[state.lang];
     const endpoint = state.data.contact.formspree_endpoint;
-    const formData = new FormData(form);
+    const fd = new FormData(form);
 
     if (!endpoint) {
-      const name = String(formData.get('name') || '');
-      const sender = String(formData.get('email') || '');
-      const msg = String(formData.get('message') || '');
-      const subject = encodeURIComponent(`Portfolio Inquiry — ${name}`);
-      const body = encodeURIComponent(`From: ${name} (${sender})\n\n${msg}`);
+      const name = String(fd.get('name') || '');
+      const sender = String(fd.get('email') || '');
+      const msg = String(fd.get('message') || '');
       status.textContent = dict.form_mailto_note;
-      window.location.href = `mailto:${state.data.contact.email}?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:${state.data.contact.email}?subject=${encodeURIComponent(`Portfolio — ${name}`)}&body=${encodeURIComponent(`Od: ${name} (${sender})\n\n${msg}`)}`;
       return;
     }
 
     try {
-      const res = await fetch(endpoint, {
-        method: 'POST',
-        body: formData,
-        headers: { Accept: 'application/json' },
-      });
+      const res = await fetch(endpoint, { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
       if (res.ok) {
         status.textContent = dict.form_sent;
         form.reset();
@@ -649,14 +649,15 @@ async function init() {
 
     if (draftRaw) {
       state.data = JSON.parse(draftRaw);
-      const banner = document.getElementById('draft-banner');
-      if (banner) banner.hidden = false;
+      document.getElementById('draft-banner').hidden = false;
     } else {
       const res = await fetch('./data/portfolio.json');
       state.data = await res.json();
     }
+
     setupEvents();
     applyTheme(state.theme);
+    applyLogo(state.logo);
     renderAll();
   } catch (err) {
     console.error('Failed to load portfolio data:', err);

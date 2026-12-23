@@ -1,54 +1,55 @@
 <!DOCTYPE html>
-<html lang="pl" data-theme="street">
+<html lang="pl" data-theme="cinema" data-logo="cut-a">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Agatka Blandzi — Dancer · Choreographer · Instructor</title>
-  <meta name="description" content="Portfolio taneczne i CV Agatki Blandzi — tancerki, choreografki i instruktorki (Poznań / Warszawa)." />
+  <meta name="description" content="Portfolio taneczne Agatki Blandzi — tancerki, choreografki i instruktorki (Poznań / Warszawa)." />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600..800;1,9..144,600..700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- Look / Theme Switcher Bar (3 distinct visual directions) -->
-  <div class="theme-switcher-bar" role="region" aria-label="Wybór stylu strony">
-    <div class="container theme-bar-inner">
-      <span class="theme-bar-label" data-i18n="theme_bar_label">Wersje wyglądu:</span>
-      <div class="theme-pills" role="tablist" aria-label="Visual themes">
-        <button type="button" class="theme-pill is-active" data-theme-target="street" data-i18n="theme_street">01 · Kinetic Bento (Burgund)</button>
-        <button type="button" class="theme-pill" data-theme-target="retro" data-i18n="theme_retro">02 · Analog Zine (Sepia 35mm)</button>
-        <button type="button" class="theme-pill" data-theme-target="mono" data-i18n="theme_mono">03 · Czarno-biały (B&amp;W)</button>
+  <!-- Preview Bar: Switch 3 Visual Themes + 3 NO4-style Logos -->
+  <div class="preview-bar" role="region" aria-label="Podgląd wersji">
+    <div class="container preview-bar-inner">
+      <div class="preview-group">
+        <span class="preview-label" data-i18n="bar_theme">Styl:</span>
+        <button type="button" class="preview-pill is-active" data-theme-target="cinema" data-i18n="theme_cinema">01 · Burgund</button>
+        <button type="button" class="preview-pill" data-theme-target="vhs" data-i18n="theme_vhs">02 · VHS</button>
+        <button type="button" class="preview-pill" data-theme-target="mono" data-i18n="theme_mono">03 · B&amp;W</button>
+      </div>
+      <div class="preview-group">
+        <span class="preview-label" data-i18n="bar_logo">Logo:</span>
+        <button type="button" class="preview-pill is-active" data-logo-target="cut-a">A</button>
+        <button type="button" class="preview-pill" data-logo-target="block-ab">B</button>
+        <button type="button" class="preview-pill" data-logo-target="sign-ab">C</button>
+        <button type="button" class="preview-pill is-accent-pill" id="open-logo-sheet-btn" data-i18n="bar_compare_logos">Porównaj loga</button>
       </div>
     </div>
   </div>
 
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <div class="brand-group">
-        <a href="#top" class="brand-mark">
-          <!-- NO4-inspired pure geometric sign: Stage Cradle + Kinetic Leap + Spotlight Orb -->
-          <svg class="brand-logo-svg" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
-            <path fill="currentColor" d="M6 21.5 A14 14 0 0 0 34 21.5 H26.2 A6.2 6.2 0 0 1 13.8 21.5 Z"/>
-            <path fill="currentColor" d="M15.2 21.5 L24.5 6.5 H31.8 L22.5 21.5 Z"/>
-            <circle class="logo-accent-cut" cx="12" cy="11.5" r="4.2"/>
-          </svg>
-          <span id="brand-name">Agatka Blandzi</span>
-        </a>
-        <span class="status-pill"><span class="live-dot" aria-hidden="true"></span><span id="header-city">POZ // WAW</span></span>
-      </div>
+      <a href="#top" class="brand-mark">
+        <span class="brand-logo-host" id="brand-logo-host" aria-hidden="true"></span>
+        <span id="brand-name">Agatka Blandzi</span>
+      </a>
 
       <nav class="main-nav" aria-label="Primary Navigation">
         <a href="#work" data-i18n="nav_work">Projekty</a>
+        <a href="#studios" data-i18n="nav_studios">Studia</a>
+        <a href="#gallery" data-i18n="nav_gallery">Zdjęcia</a>
         <a href="#about" data-i18n="nav_about">O mnie</a>
-        <a href="#cv" data-i18n="nav_cv">Doświadczenie</a>
         <a href="#contact" data-i18n="nav_contact">Kontakt</a>
       </nav>
 
       <div class="header-actions">
         <div class="lang-switch" role="group" aria-label="Language switch">
           <button type="button" class="lang-btn is-active" data-lang="pl">PL</button>
+          <span class="lang-sep">/</span>
           <button type="button" class="lang-btn" data-lang="en">EN</button>
         </div>
         <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle menu">
@@ -60,191 +61,127 @@
 
     <div class="mobile-drawer" id="mobile-drawer" hidden>
       <a href="#work" data-i18n="nav_work">Projekty</a>
+      <a href="#studios" data-i18n="nav_studios">Studia</a>
+      <a href="#gallery" data-i18n="nav_gallery">Zdjęcia</a>
       <a href="#about" data-i18n="nav_about">O mnie</a>
-      <a href="#cv" data-i18n="nav_cv">Doświadczenie</a>
       <a href="#contact" data-i18n="nav_contact">Kontakt</a>
     </div>
   </header>
 
   <div class="draft-banner" id="draft-banner" hidden>
     <div class="container draft-banner-inner">
-      <span>Podgląd zmian z lokalnego panelu CMS (wersja robocza)</span>
+      <span>Podgląd roboczy z Panelu CMS</span>
       <div class="draft-banner-actions">
         <a href="./editor.html" class="draft-link">Wróć do CMS</a>
-        <button type="button" id="clear-draft-btn" class="draft-reset-btn">Pokaż wersję zapisaną</button>
+        <button type="button" id="clear-draft-btn" class="draft-reset-btn">Pokaż zapisane</button>
       </div>
     </div>
   </div>
 
   <main>
     <!-- Hero -->
-    <section class="hero section">
-      <div class="container hero-bento">
-        <div class="bento-tile hero-main-tile">
-          <div class="tile-meta-row">
-            <span class="mono-tag" id="hero-location"></span>
-            <span class="mono-tag tag-accent" data-i18n="hero_badge_right">SCENA · RUCH · KAMERA</span>
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="vhs-osd" aria-hidden="true">
+            <span class="vhs-rec">● REC</span>
+            <span>SP · CH-01</span>
+            <span>POZ // WAW</span>
           </div>
+          <p class="hero-location" id="hero-location"></p>
           <h1 class="hero-title" id="hero-name">Agatka Blandzi</h1>
           <p class="hero-tagline" id="hero-tagline"></p>
-          <p class="hero-statement" id="hero-statement"></p>
-          <div class="hero-cta-row">
-            <button type="button" class="btn btn-crimson" id="hero-reel-btn">
-              <span class="play-dot" aria-hidden="true">▶</span>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="hero-reel-btn">
+              <span class="play-icon" aria-hidden="true">▶</span>
               <span id="hero-reel-label"></span>
             </button>
-            <a href="#work" class="btn btn-outline-light" data-i18n="hero_cta_work">Zobacz projekty ↓</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="nav_contact">Kontakt</a>
           </div>
         </div>
 
-        <figure class="bento-tile hero-portrait-tile">
-          <div class="media-frame portrait-frame" id="hero-media-slot"></div>
-          <figcaption class="portrait-hud">
-            <span class="mono-tag" id="hero-caption"></span>
-            <span class="mono-tag">PL / EN</span>
-          </figcaption>
-        </figure>
-
-        <!-- 3 Highlight Tiles -->
-        <div class="hero-stats-row">
-          <div class="bento-tile stat-tile is-burgundy">
-            <span class="mono-tag" data-i18n="stat_stage_kicker">01 // SCENA STADIONOWA</span>
-            <strong class="stat-title">Obrotowy Tour 2026</strong>
-            <span class="stat-sub" data-i18n="stat_stage_sub">PGE Narodowy · Stadion Śląski</span>
-          </div>
-          <div class="bento-tile stat-tile is-dark">
-            <span class="mono-tag" data-i18n="stat_music_kicker">02 // MUZYKALNOŚĆ</span>
-            <strong class="stat-title" data-i18n="stat_music_title">Szkoła muzyczna</strong>
-            <span class="stat-sub" data-i18n="stat_music_sub">Skrzypce · Śpiew · Rytm</span>
-          </div>
-          <div class="bento-tile stat-tile is-light">
-            <span class="mono-tag" data-i18n="stat_set_kicker">03 // GOTOWA NA PLAN</span>
-            <strong class="stat-title" data-i18n="stat_set_title">Angielski C2 &amp; Kat. B</strong>
-            <span class="stat-sub" data-i18n="stat_set_sub">Liceum w USA · Poznań / WAW</span>
-          </div>
+        <div class="hero-visual">
+          <div class="hero-photo-wrap" id="hero-media-slot"></div>
         </div>
       </div>
     </section>
 
-    <!-- Kinetic Ticker -->
-    <div class="marquee-band" aria-hidden="true">
-      <div class="marquee-track">
-        <span>DAWID PODSIADŁO · OBROTOWY TOUR 2026</span>
-        <span class="marquee-sep">//</span>
-        <span>GOLDWING FILM 2025</span>
-        <span class="marquee-sep">//</span>
-        <span>TWÓJ, DAWID</span>
-        <span class="marquee-sep">//</span>
-        <span>BAZA — LEGION</span>
-        <span class="marquee-sep">//</span>
-        <span>DANCE.LAB INSTRUCTOR</span>
-        <span class="marquee-sep">//</span>
-        <span>CZEBA SIĘ WYLUZOWAĆ</span>
-        <span class="marquee-sep">//</span>
-        <span>CLOSED TRAINING GROUP S4–S6</span>
-        <span class="marquee-sep">//</span>
-        <span>DAWID PODSIADŁO · OBROTOWY TOUR 2026</span>
-        <span class="marquee-sep">//</span>
-        <span>GOLDWING FILM 2025</span>
-        <span class="marquee-sep">//</span>
-        <span>TWÓJ, DAWID</span>
-        <span class="marquee-sep">//</span>
-        <span>BAZA — LEGION</span>
-        <span class="marquee-sep">//</span>
-        <span>DANCE.LAB INSTRUCTOR</span>
-        <span class="marquee-sep">//</span>
-        <span>CZEBA SIĘ WYLUZOWAĆ</span>
-        <span class="marquee-sep">//</span>
-        <span>CLOSED TRAINING GROUP S4–S6</span>
-        <span class="marquee-sep">//</span>
-      </div>
-    </div>
-
-    <!-- Selected Works -->
-    <section class="section" id="work">
+    <!-- Selected Work -->
+    <section class="section section-rule" id="work">
       <div class="container">
         <div class="section-head">
-          <div>
-            <p class="eyebrow" data-i18n="work_eyebrow">01 // PORTFOLIO</p>
-            <h2 class="section-title" data-i18n="work_title">Wybrane projekty</h2>
-          </div>
-          <div class="filter-bar" role="tablist" aria-label="Filter projects">
-            <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="filter_all">Wszystkie</button>
-            <button type="button" class="filter-btn" data-filter="stage" data-i18n="filter_stage">Scena &amp; Koncerty</button>
-            <button type="button" class="filter-btn" data-filter="original" data-i18n="filter_original">Autorskie &amp; Wideo</button>
-            <button type="button" class="filter-btn" data-filter="training" data-i18n="filter_training">Formacje &amp; Studia</button>
-          </div>
+          <h2 class="section-title" data-i18n="work_title">Wybrane projekty</h2>
+          <span class="section-counter" id="work-counter">03</span>
         </div>
-
-        <div class="works-bento" id="works-grid"></div>
+        <div class="projects-layout" id="projects-grid"></div>
       </div>
     </section>
 
-    <!-- About -->
-    <section class="section section-border" id="about">
-      <div class="container about-bento">
-        <div class="bento-tile about-media-tile">
-          <div class="media-frame about-frame" id="about-media-slot"></div>
-        </div>
-        <div class="bento-tile about-copy-tile">
-          <p class="eyebrow" data-i18n="about_eyebrow">02 // O MNIE</p>
-          <h2 class="section-title" data-i18n="about_title">Od muzyki na scenę</h2>
-          <p class="about-lead" id="about-lead"></p>
-          <div class="about-body" id="about-body"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience & Skills -->
-    <section class="section section-border" id="cv">
+    <!-- Real Studios & Agencies Logos -->
+    <section class="section section-rule" id="studios">
       <div class="container">
         <div class="section-head">
-          <div>
-            <p class="eyebrow" data-i18n="cv_eyebrow">03 // CV</p>
-            <h2 class="section-title" data-i18n="cv_title">Doświadczenie</h2>
+          <h2 class="section-title" data-i18n="studios_title">Studia i grupy</h2>
+        </div>
+        <div class="studios-grid" id="studios-grid"></div>
+      </div>
+    </section>
+
+    <!-- Photography / Lookbook Gallery -->
+    <section class="section section-rule" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="gallery_title">Zdjęcia</h2>
+          <div class="filter-bar" role="tablist" aria-label="Filter gallery">
+            <button type="button" class="filter-btn is-active" data-gallery-filter="all" data-i18n="filter_all">Wszystkie</button>
+            <button type="button" class="filter-btn" data-gallery-filter="stage" data-i18n="filter_stage">Scena &amp; Ruch</button>
+            <button type="button" class="filter-btn" data-gallery-filter="editorial" data-i18n="filter_editorial">Editorial</button>
+            <button type="button" class="filter-btn" data-gallery-filter="casting" data-i18n="filter_casting">Casting</button>
           </div>
         </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
 
-        <div class="facts-grid" id="casting-facts"></div>
-
-        <div class="skills-grid" id="skills-grid"></div>
-
-        <div class="collab-block">
-          <h3 class="subsection-title" data-i18n="collab_title">Wybrane współprace</h3>
-          <div class="logos-strip" id="logos-strip" aria-label="Studios and Artists"></div>
-          <div class="collab-grid" id="collab-grid"></div>
+    <!-- About & Specs (Short, No Fluff) -->
+    <section class="section section-rule" id="about">
+      <div class="container about-layout">
+        <div class="about-photo-col">
+          <div class="about-photo-wrap" id="about-media-slot"></div>
+        </div>
+        <div class="about-text-col">
+          <h2 class="section-title" data-i18n="about_title">O mnie</h2>
+          <p class="about-bio" id="about-bio"></p>
+          <dl class="facts-list" id="facts-list"></dl>
         </div>
       </div>
     </section>
 
     <!-- Contact -->
-    <section class="section section-border contact-section" id="contact">
-      <div class="container contact-grid">
-        <div class="bento-tile contact-info-tile">
-          <p class="eyebrow" data-i18n="contact_eyebrow">04 // BOOKING</p>
-          <h2 class="section-title" data-i18n="contact_title">Porozmawiajmy o projekcie</h2>
-          <p class="contact-note" id="contact-note"></p>
-
-          <div class="contact-links">
-            <div class="contact-row">
-              <span class="contact-label">Email</span>
-              <div class="contact-email-wrap">
-                <a href="#" id="contact-email-link" class="contact-value"></a>
+    <section class="section section-rule" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-left">
+          <h2 class="section-title" data-i18n="contact_title">Kontakt</h2>
+          <div class="contact-items">
+            <div class="contact-item">
+              <span class="contact-k">Email</span>
+              <div class="contact-email-line">
+                <a href="#" id="contact-email-link" class="contact-v"></a>
                 <button type="button" class="copy-btn" id="copy-email-btn" data-i18n="copy_email">Kopiuj</button>
               </div>
             </div>
-            <div class="contact-row">
-              <span class="contact-label">Instagram</span>
-              <a href="#" target="_blank" rel="noopener noreferrer" id="contact-ig-link" class="contact-value"></a>
+            <div class="contact-item">
+              <span class="contact-k">Instagram</span>
+              <a href="#" target="_blank" rel="noopener noreferrer" id="contact-ig-link" class="contact-v"></a>
             </div>
-            <div class="contact-row">
-              <span class="contact-label">YouTube</span>
-              <a href="#" target="_blank" rel="noopener noreferrer" id="contact-yt-link" class="contact-value"></a>
+            <div class="contact-item">
+              <span class="contact-k">YouTube</span>
+              <a href="#" target="_blank" rel="noopener noreferrer" id="contact-yt-link" class="contact-v"></a>
             </div>
           </div>
         </div>
 
-        <form class="bento-tile contact-form" id="contact-form">
+        <form class="contact-form" id="contact-form">
           <div class="form-row">
             <label for="sender-name" data-i18n="form_name">Imię / Nazwa</label>
             <input type="text" id="sender-name" name="name" required />
@@ -257,7 +194,7 @@
             <label for="sender-message" data-i18n="form_message">Wiadomość</label>
             <textarea id="sender-message" name="message" rows="4" required></textarea>
           </div>
-          <button type="submit" class="btn btn-crimson" data-i18n="form_submit">Wyślij wiadomość</button>
+          <button type="submit" class="btn btn-primary" data-i18n="form_submit">Wyślij</button>
           <p class="form-status" id="form-status" aria-live="polite"></p>
         </form>
       </div>
@@ -271,27 +208,45 @@
         <a href="#" target="_blank" rel="noopener noreferrer" id="footer-ig">Instagram</a>
         <a href="#" target="_blank" rel="noopener noreferrer" id="footer-yt">YouTube</a>
         <a href="./editor.html" data-i18n="footer_cms">Panel CMS</a>
-        <a href="#top" data-i18n="back_to_top">Do góry ↑</a>
+        <a href="#top" data-i18n="back_to_top">↑</a>
       </div>
     </div>
   </footer>
 
-  <!-- Project Detail & Video Modal -->
+  <!-- Project & Video Modal -->
   <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-panel">
-      <div class="modal-header-bar">
-        <span class="modal-bar-label" id="modal-bar-label">PROJECT</span>
+      <div class="modal-bar">
+        <span id="modal-bar-label"></span>
         <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
       </div>
       <div class="modal-media" id="modal-media"></div>
       <div class="modal-body">
-        <p class="eyebrow" id="modal-meta"></p>
         <h3 class="modal-title" id="modal-title"></h3>
-        <p class="modal-role" id="modal-role"></p>
+        <p class="modal-meta" id="modal-meta"></p>
         <p class="modal-desc" id="modal-desc"></p>
-        <p class="modal-credits" id="modal-credits"></p>
         <div class="modal-actions" id="modal-actions"></div>
       </div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="modal-backdrop" id="lightbox-modal" hidden role="dialog" aria-modal="true" aria-label="Photo preview">
+    <div class="lightbox-panel">
+      <button type="button" class="modal-close lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+      <img id="lightbox-img" alt="" />
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- 3 NO4-Style Logo Comparison Sheet Modal -->
+  <div class="modal-backdrop" id="logo-sheet-modal" hidden role="dialog" aria-modal="true" aria-labelledby="logo-sheet-title">
+    <div class="modal-panel logo-sheet-panel">
+      <div class="modal-bar">
+        <span id="logo-sheet-title" data-i18n="logo_sheet_title">Propozycje logo (styl NO4 / Kuba Jankowiak)</span>
+        <button type="button" class="modal-close" id="logo-sheet-close" aria-label="Close">&times;</button>
+      </div>
+      <div class="logo-sheet-grid" id="logo-sheet-grid"></div>
     </div>
   </div>
 
