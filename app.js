@@ -350,7 +350,11 @@ function renderGallery() {
   items.forEach((item, idx) => {
     const btn = document.createElement('button');
     btn.type = 'button';
-    const isLandscape = item.src.includes('dance-led-2') || item.src.includes('dance-led-3');
+    const isLandscape =
+      item.src.includes('dance-led-2') ||
+      item.src.includes('dance-led-3') ||
+      item.src.includes('twoj-dawid-live') ||
+      item.src.includes('twoj-dawid-clip');
     btn.className = isLandscape ? 'gallery-item is-wide' : 'gallery-item';
     btn.addEventListener('click', () => openLightbox(item));
 
@@ -380,7 +384,9 @@ function renderAbout() {
     slot.appendChild(img);
   }
 
-  document.getElementById('about-bio').textContent = pick(a, 'bio');
+  const bioEl = document.getElementById('about-bio');
+  bioEl.style.whiteSpace = 'pre-line';
+  bioEl.textContent = pick(a, 'bio');
 
   const list = document.getElementById('facts-list');
   list.innerHTML = '';

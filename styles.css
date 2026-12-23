@@ -22,24 +22,25 @@
 }
 
 /* =========================================================
-   THEME 02 · VHS / 90s ANALOG TAPE ARCHIVE
+   THEME 02 · VHS / 90s ANALOG TAPE SLEEVE (Bright CRT silver + VCR Cobalt + REC Red)
+   Completely distinct from dark Burgund and stark B&W!
    ========================================================= */
 html[data-theme="vhs"] {
-  --bg: #0b0c10;
-  --surface: #12141b;
-  --surface-2: #191c26;
-  --ink: #eceee6;
-  --ink-muted: #8f96a6;
-  --line: rgba(236, 238, 230, 0.18);
-  --accent: #ff2a3b;
-  --accent-deep: #3b6bff;
+  --bg: #e7eae3;
+  --surface: #f2f4ee;
+  --surface-2: #dde1d8;
+  --ink: #101422;
+  --ink-muted: #50576b;
+  --line: rgba(16, 20, 34, 0.22);
+  --accent: #183bf0;
+  --accent-deep: #e51d2e;
   --accent-ink: #ffffff;
   --display: "Space Grotesk", "Syne", sans-serif;
   --sans: "Space Grotesk", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
   --radius: 0px;
-  --photo-filter: contrast(1.1) saturate(0.92);
-  --photo-filter-hover: contrast(1.16) saturate(1.04);
+  --photo-filter: contrast(1.07) saturate(0.95);
+  --photo-filter-hover: contrast(1.12) saturate(1.04);
 }
 
 /* =========================================================
@@ -93,8 +94,8 @@ html[data-theme="vhs"] body::after {
   z-index: 90;
   background: repeating-linear-gradient(
     0deg,
-    rgba(255, 255, 255, 0.025) 0px,
-    rgba(255, 255, 255, 0.025) 1px,
+    rgba(16, 20, 34, 0.03) 0px,
+    rgba(16, 20, 34, 0.03) 1px,
     transparent 1px,
     transparent 3px
   );
@@ -407,8 +408,8 @@ html[data-theme="vhs"] .vhs-osd {
 }
 
 .vhs-rec {
-  color: var(--accent);
-  font-weight: 600;
+  color: #e51d2e;
+  font-weight: 700;
 }
 
 .hero-location {
@@ -438,7 +439,7 @@ html[data-theme="vhs"] .hero-title {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: -0.03em;
-  text-shadow: -2px 0 rgba(255, 42, 59, 0.5), 2px 0 rgba(59, 107, 255, 0.5);
+  text-shadow: -2px 0 rgba(229, 29, 46, 0.36), 2px 0 rgba(24, 59, 240, 0.36);
 }
 
 html[data-theme="mono"] .hero-title {
@@ -522,8 +523,8 @@ html[data-theme="cinema"] .hero-photo-wrap::after {
 }
 
 html[data-theme="vhs"] .hero-photo-wrap {
-  border: 1px solid var(--line);
-  box-shadow: -3px 0 0 rgba(255, 42, 59, 0.45), 3px 0 0 rgba(59, 107, 255, 0.45);
+  border: 1.5px solid #101422;
+  box-shadow: 5px 5px 0 #183bf0;
 }
 
 html[data-theme="mono"] .hero-photo-wrap {
@@ -742,46 +743,42 @@ html[data-theme="mono"] .project-title {
 }
 
 /* REAL LOGOS ADAPTED TO EACH THEME VIA FILTERS (NO FAKE SVGS!) */
-/* Dark themes (cinema & vhs): black-bg logos blend cleanly via screen; white-bg logo (BAZA) inverts first */
-html[data-theme="cinema"] .studio-logo-img[data-surface="dark"],
-html[data-theme="vhs"] .studio-logo-img[data-surface="dark"] {
+/* Dark theme (cinema): black-bg logos blend cleanly via screen; white-bg logo (BAZA) inverts first */
+html[data-theme="cinema"] .studio-logo-img[data-surface="dark"] {
   filter: grayscale(100%) contrast(1.4) brightness(1.1);
   mix-blend-mode: screen;
   opacity: 0.9;
 }
 
-html[data-theme="cinema"] .studio-logo-img[data-surface="light"],
-html[data-theme="vhs"] .studio-logo-img[data-surface="light"] {
+html[data-theme="cinema"] .studio-logo-img[data-surface="light"] {
   filter: grayscale(100%) invert(1) contrast(1.35) brightness(1.08);
   mix-blend-mode: screen;
   opacity: 0.9;
 }
 
-/* Subtle crimson glow tint on hover in Cinema, phosphor glow in VHS */
 html[data-theme="cinema"] .studio-item:hover .studio-logo-img {
   opacity: 1;
   transform: scale(1.04);
 }
 
-html[data-theme="vhs"] .studio-logo-img {
-  filter: grayscale(100%) sepia(15%) hue-rotate(310deg) contrast(1.45) brightness(1.12);
-}
-
-html[data-theme="vhs"] .studio-logo-img[data-surface="light"] {
-  filter: grayscale(100%) invert(1) sepia(15%) hue-rotate(310deg) contrast(1.4) brightness(1.12);
-}
-
-/* Light theme (mono): black-bg logos invert to crisp black on white via multiply; white-bg logo stays pure black */
+/* Light themes (vhs & mono): black-bg logos invert to crisp dark on light via multiply; white-bg logo stays dark */
+html[data-theme="vhs"] .studio-logo-img[data-surface="dark"],
 html[data-theme="mono"] .studio-logo-img[data-surface="dark"] {
   filter: grayscale(100%) invert(1) contrast(1.55) brightness(1.05);
   mix-blend-mode: multiply;
   opacity: 0.92;
 }
 
+html[data-theme="vhs"] .studio-logo-img[data-surface="light"],
 html[data-theme="mono"] .studio-logo-img[data-surface="light"] {
   filter: grayscale(100%) contrast(1.35);
   mix-blend-mode: multiply;
   opacity: 0.95;
+}
+
+html[data-theme="vhs"] .studio-item {
+  border-color: #101422;
+  box-shadow: 3px 3px 0 rgba(24, 59, 240, 0.22);
 }
 
 .studio-meta {

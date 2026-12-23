@@ -99,23 +99,25 @@
   ],
   "gallery": [
     { "src": "assets/photos/stage-bw.jpg", "tag": "stage", "caption_pl": "Scena", "caption_en": "Stage" },
+    { "src": "assets/photos/twoj-dawid-live.jpg", "tag": "stage", "caption_pl": "Twój, Dawid — Koncert", "caption_en": "Twój, Dawid — Live" },
     { "src": "assets/photos/stage-purple.jpg", "tag": "stage", "caption_pl": "Scena / Live", "caption_en": "Stage / Live" },
     { "src": "assets/photos/subway-backbend.jpg", "tag": "stage", "caption_pl": "Ruch / Street", "caption_en": "Movement / Street" },
     { "src": "assets/photos/editorial-crouch.jpg", "tag": "editorial", "caption_pl": "Editorial", "caption_en": "Editorial" },
     { "src": "assets/photos/dance-smoke.jpg", "tag": "stage", "caption_pl": "Studio / Dym", "caption_en": "Studio / Smoke" },
     { "src": "assets/photos/balaclava.jpg", "tag": "editorial", "caption_pl": "Editorial", "caption_en": "Editorial" },
+    { "src": "assets/photos/twoj-dawid-clip.jpg", "tag": "stage", "caption_pl": "Twój, Dawid — Dotknij nieba", "caption_en": "Twój, Dawid — Music Video" },
     { "src": "assets/photos/dance-led-1.jpg", "tag": "stage", "caption_pl": "Taniec / LED", "caption_en": "Dance / LED" },
     { "src": "assets/photos/editorial-full.jpg", "tag": "editorial", "caption_pl": "Editorial", "caption_en": "Editorial" },
     { "src": "assets/photos/backstage-furhat.jpg", "tag": "editorial", "caption_pl": "Backstage 35mm", "caption_en": "Backstage 35mm" },
     { "src": "assets/photos/dance-led-2.jpg", "tag": "stage", "caption_pl": "Taniec / LED", "caption_en": "Dance / LED" },
     { "src": "assets/photos/editorial-side.jpg", "tag": "editorial", "caption_pl": "Portret", "caption_en": "Portrait" },
-    { "src": "assets/photos/casting-front.jpg", "tag": "casting", "caption_pl": "Casting", "caption_en": "Casting" },
-    { "src": "assets/photos/casting-smile.jpg", "tag": "casting", "caption_pl": "Casting", "caption_en": "Casting" }
+    { "src": "assets/photos/casting-smile.jpg", "tag": "casting", "caption_pl": "Casting", "caption_en": "Casting" },
+    { "src": "assets/photos/casting-glance.jpg", "tag": "casting", "caption_pl": "Casting", "caption_en": "Casting" }
   ],
   "about": {
     "portrait_image": "assets/photos/casting-front.jpg",
-    "bio_pl": "Mam 18 lat, działam między Poznaniem a Warszawą. Tańczę na scenach koncertowych — m.in. na stadionowej trasie Obrotowy Tour 2026 Dawida Podsiadły (PGE Narodowy, Stadion Śląski) oraz z Twój, Dawid. Prowadzę zajęcia w poznańskim Dance.Lab, wcześniej przez kilka lat byłam związana z Czeba Się Wyluzować, a w Warszawie trenuję w CTG. (Sezony 4–6) oraz w programie B.A.Z.A. Legion (Sandy Rzeźniczak & Maniek Kotarski / BAZA Talent). W 2025 wyreżyserowałam i ułożyłam choreografię do własnego filmu tanecznego GOLDWING.",
-    "bio_en": "18-year-old dancer, choreographer, and instructor working between Poznań and Warsaw. Stage credits include Dawid Podsiadło's Obrotowy Tour 2026 (PGE Narodowy, Silesian Stadium) and live shows with Twój, Dawid. I teach regular classes at Dance.Lab in Poznań, previously trained and performed with Czeba Się Wyluzować, and train in Warsaw in CTG. (Seasons 4–6) and the B.A.Z.A. Legion program (Sandy Rzeźniczak & Maniek Kotarski / BAZA Talent). In 2025, I directed and choreographed my own dance film, GOLDWING.",
+    "bio_pl": "Wieloletnie doświadczenie sceniczne — od szkoły muzycznej (skrzypce, śpiew) po duże sceny koncertowe, m.in. stadionową trasę Obrotowy Tour 2026 Dawida Podsiadły (PGE Narodowy, Stadion Śląski), występy i teledysk z Twój, Dawid oraz autorski projekt GOLDWING. Swobodnie czuję się zarówno przed wielotysięczną publicznością, jak i przed kamerą.\n\n[Miejsce na osobisty opis Agatki do uzupełnienia w Panelu CMS]",
+    "bio_en": "Years of stage experience—from music school (violin, vocals) to major concert stages including Dawid Podsiadło's Obrotowy Tour 2026 (PGE Narodowy, Silesian Stadium), live shows and music video with Twój, Dawid, and the independent film GOLDWING. Natural ease both in front of stadium crowds and on camera.\n\n[Space for Agatka's personal bio — editable in the CMS]",
     "facts": [
       {
         "label_pl": "Miasta",
