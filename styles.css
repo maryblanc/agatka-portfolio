@@ -596,17 +596,17 @@ html[data-theme="mono"] .hero-photo-wrap {
   overflow: hidden;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
-  padding: 0.95rem 0;
+  padding: 0.65rem 0;
   background: var(--surface);
 }
 
 .drift-track {
   display: flex;
-  gap: 2.2rem;
+  gap: 1.6rem;
   white-space: nowrap;
   font-family: var(--display);
-  font-size: clamp(1.2rem, 2.2vw, 1.85rem);
-  letter-spacing: 0.04em;
+  font-size: clamp(0.84rem, 1.54vw, 1.3rem);
+  letter-spacing: 0.05em;
   will-change: transform;
   color: var(--ink);
 }
