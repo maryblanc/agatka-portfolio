@@ -57,9 +57,9 @@
   ],
   "studios": [
     {
-      "name": "BAZA — Legion",
-      "role_pl": "Tancerka · Baza agencji",
-      "role_en": "Roster Dancer",
+      "name": "B.A.Z.A. Legion",
+      "role_pl": "Program treningowy · Sandy Rzeźniczak & Maniek Kotarski",
+      "role_en": "Training Program · Sandy Rzeźniczak & Maniek Kotarski",
       "city_pl": "Warszawa",
       "city_en": "Warsaw",
       "years": "2024–2026",
@@ -114,8 +114,8 @@
   ],
   "about": {
     "portrait_image": "assets/photos/casting-front.jpg",
-    "bio_pl": "Mam 18 lat, działam między Poznaniem a Warszawą. Tańczę na scenach koncertowych — m.in. na stadionowej trasie Obrotowy Tour 2026 Dawida Podsiadły (PGE Narodowy, Stadion Śląski) oraz z Twój, Dawid. Prowadzę zajęcia w poznańskim Dance.Lab, wcześniej przez kilka lat byłam związana z Czeba Się Wyluzować, a w Warszawie trenuję w CTG. (Sezony 4–6) i działam w agencji BAZA (Legion). W 2025 wyreżyserowałam i ułożyłam choreografię do własnego filmu tanecznego GOLDWING.",
-    "bio_en": "18-year-old dancer, choreographer, and instructor working between Poznań and Warsaw. Stage credits include Dawid Podsiadło's Obrotowy Tour 2026 (PGE Narodowy, Silesian Stadium) and live shows with Twój, Dawid. I teach regular classes at Dance.Lab in Poznań, previously trained and performed with Czeba Się Wyluzować, and work in Warsaw with CTG. (Seasons 4–6) and BAZA Talent (Legion). In 2025, I directed and choreographed my own dance film, GOLDWING.",
+    "bio_pl": "Mam 18 lat, działam między Poznaniem a Warszawą. Tańczę na scenach koncertowych — m.in. na stadionowej trasie Obrotowy Tour 2026 Dawida Podsiadły (PGE Narodowy, Stadion Śląski) oraz z Twój, Dawid. Prowadzę zajęcia w poznańskim Dance.Lab, wcześniej przez kilka lat byłam związana z Czeba Się Wyluzować, a w Warszawie trenuję w CTG. (Sezony 4–6) oraz w programie B.A.Z.A. Legion (Sandy Rzeźniczak & Maniek Kotarski / BAZA Talent). W 2025 wyreżyserowałam i ułożyłam choreografię do własnego filmu tanecznego GOLDWING.",
+    "bio_en": "18-year-old dancer, choreographer, and instructor working between Poznań and Warsaw. Stage credits include Dawid Podsiadło's Obrotowy Tour 2026 (PGE Narodowy, Silesian Stadium) and live shows with Twój, Dawid. I teach regular classes at Dance.Lab in Poznań, previously trained and performed with Czeba Się Wyluzować, and train in Warsaw in CTG. (Seasons 4–6) and the B.A.Z.A. Legion program (Sandy Rzeźniczak & Maniek Kotarski / BAZA Talent). In 2025, I directed and choreographed my own dance film, GOLDWING.",
     "facts": [
       {
         "label_pl": "Miasta",
