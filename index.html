@@ -9,9 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=5" />
+  <link rel="stylesheet" href="./styles.css?v=6" />
 </head>
 <body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   <!-- Preview Bar: Switch 3 Visual Themes + 3 NO4-style Logos -->
   <div class="preview-bar" role="region" aria-label="Podgląd wersji">
     <div class="container preview-bar-inner">
@@ -89,7 +90,10 @@
             <span>POZ // WAW</span>
           </div>
           <p class="hero-location" id="hero-location"></p>
-          <h1 class="hero-title" id="hero-name">Agatka Blandzi</h1>
+          <h1 class="hero-title" id="hero-name">
+            <span class="reveal-line"><span>Agatka</span></span>
+            <span class="reveal-line"><span>Blandzi</span></span>
+          </h1>
           <p class="hero-tagline" id="hero-tagline"></p>
           <div class="hero-actions">
             <button type="button" class="btn btn-primary" id="hero-reel-btn">
@@ -105,6 +109,21 @@
         </div>
       </div>
     </section>
+
+    <!-- Scroll-Driven Horizontal Drift Band -->
+    <div class="drift-strip" aria-hidden="true">
+      <div class="drift-track" id="drift-track">
+        <span>DAWID PODSIADŁO · OBROTOWY TOUR</span><span class="drift-dot">✦</span>
+        <span>GOLDWING</span><span class="drift-dot">✦</span>
+        <span>TWÓJ, DAWID</span><span class="drift-dot">✦</span>
+        <span>B.A.Z.A. LEGION</span><span class="drift-dot">✦</span>
+        <span>CTG.</span><span class="drift-dot">✦</span>
+        <span>DANCE.LAB</span><span class="drift-dot">✦</span>
+        <span>CZEBA SIĘ WYLUZOWAĆ</span><span class="drift-dot">✦</span>
+        <span>DAWID PODSIADŁO · OBROTOWY TOUR</span><span class="drift-dot">✦</span>
+        <span>GOLDWING</span>
+      </div>
+    </div>
 
     <!-- Selected Work -->
     <section class="section section-rule" id="work">
@@ -250,6 +269,6 @@
     </div>
   </div>
 
-  <script type="module" src="./app.js?v=5"></script>
+  <script type="module" src="./app.js?v=6"></script>
 </body>
 </html>

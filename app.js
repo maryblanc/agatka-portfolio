@@ -220,7 +220,19 @@ function renderHero() {
   const p = state.data.profile;
   document.getElementById('brand-name').textContent = p.name;
   document.getElementById('footer-name').textContent = p.name;
-  document.getElementById('hero-name').textContent = p.name;
+
+  const heroTitle = document.getElementById('hero-name');
+  const parts = String(p.name || 'Agatka Blandzi').trim().split(/\s+/);
+  heroTitle.innerHTML = '';
+  parts.forEach((word) => {
+    const outer = document.createElement('span');
+    outer.className = 'reveal-line';
+    const inner = document.createElement('span');
+    inner.textContent = word;
+    outer.appendChild(inner);
+    heroTitle.appendChild(outer);
+  });
+
   document.getElementById('hero-location').textContent = pick(p, 'location');
   document.getElementById('hero-tagline').textContent = pick(p, 'tagline');
   document.getElementById('hero-reel-label').textContent = pick(p, 'showreel_label');
@@ -244,7 +256,7 @@ function renderProjects() {
   items.forEach((proj, idx) => {
     const card = document.createElement('button');
     card.type = 'button';
-    card.className = idx === 0 ? 'project-card is-lead' : 'project-card';
+    card.className = idx === 0 ? 'project-card is-lead reveal-on-scroll' : 'project-card reveal-on-scroll';
     card.addEventListener('click', () => openProjectModal(proj));
 
     const media = document.createElement('div');
@@ -305,7 +317,7 @@ function renderStudios() {
   grid.innerHTML = '';
   (state.data.studios || []).forEach((st) => {
     const card = document.createElement('div');
-    card.className = 'studio-item';
+    card.className = 'studio-item reveal-on-scroll';
 
     const stage = document.createElement('div');
     stage.className = 'studio-logo-stage';
@@ -532,6 +544,77 @@ function renderAll() {
   renderGallery();
   renderAbout();
   renderContact();
+  setupScrollDynamics();
+}
+
+let revealObserver = null;
+let scrollDynamicsBound = false;
+
+function updateScrollDynamics() {
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const y = window.scrollY;
+  const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+  const progressEl = document.getElementById('scroll-progress');
+  if (progressEl) {
+    progressEl.style.width = `${(y / maxScroll) * 100}%`;
+  }
+  if (reduced) return;
+
+  const driftEl = document.getElementById('drift-track');
+  if (driftEl) {
+    driftEl.style.transform = `translate3d(${-(y * 0.24) % 640}px, 0, 0)`;
+  }
+
+  const heroPhoto = document.getElementById('hero-media-slot');
+  if (heroPhoto) {
+    const heroProgress = Math.min(1, y / 600);
+    heroPhoto.style.transform = `translate3d(0, ${(heroProgress * 30).toFixed(1)}px, 0) scale(${(1 + heroProgress * 0.055).toFixed(4)})`;
+  }
+
+  const vh = window.innerHeight;
+  const center = vh * 0.5;
+  document.querySelectorAll('#gallery-grid .gallery-item').forEach((card) => {
+    const rect = card.getBoundingClientRect();
+    const cardCenter = rect.top + rect.height * 0.5;
+    const dist = Math.min(1, Math.abs(cardCenter - center) / (vh * 0.72));
+    const scale = 1.03 - dist * 0.1;
+    const opacity = 1 - dist * 0.22;
+    card.style.transform = `scale(${scale.toFixed(4)})`;
+    card.style.opacity = opacity.toFixed(3);
+  });
+}
+
+function setupScrollDynamics() {
+  if (revealObserver) revealObserver.disconnect();
+  revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add('is-visible');
+      });
+    },
+    { threshold: 0.1 }
+  );
+  document.querySelectorAll('.reveal-on-scroll').forEach((el) => revealObserver.observe(el));
+
+  if (!scrollDynamicsBound) {
+    let ticking = false;
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (!ticking) {
+          requestAnimationFrame(() => {
+            updateScrollDynamics();
+            ticking = false;
+          });
+          ticking = true;
+        }
+      },
+      { passive: true }
+    );
+    window.addEventListener('resize', updateScrollDynamics, { passive: true });
+    scrollDynamicsBound = true;
+  }
+  updateScrollDynamics();
 }
 
 function setupEvents() {
@@ -564,6 +647,7 @@ function setupEvents() {
         b.classList.toggle('is-active', b === btn)
       );
       renderGallery();
+      updateScrollDynamics();
     });
   });
 

@@ -511,6 +511,8 @@ html[data-theme="mono"] .btn-primary:hover {
   aspect-ratio: 4 / 5;
   overflow: hidden;
   background: var(--surface);
+  will-change: transform;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 /* Dark Cinema soft edge blend so the chiaroscuro fur/satin portrait melts into dark canvas */
@@ -537,12 +539,132 @@ html[data-theme="mono"] .hero-photo-wrap {
   object-fit: cover;
   object-position: center 20%;
   filter: var(--photo-filter);
+  transform: scale(1.05);
+  animation: slowBreathe 14s ease-in-out infinite alternate;
   transition: transform 0.6s ease, filter 0.35s ease;
 }
 
 .hero-photo-wrap:hover img {
-  transform: scale(1.02);
   filter: var(--photo-filter-hover);
+}
+
+/* =========================================================
+   DYNAMIC MOTION SYSTEM (Progress, Reveal, Drift, Scroll-Zoom)
+   ========================================================= */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  background: var(--accent);
+  z-index: 120;
+  transition: width 0.08s linear;
+}
+
+.reveal-line {
+  display: block;
+  overflow: hidden;
+}
+
+.reveal-line > span {
+  display: inline-block;
+  animation: lineRise 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.reveal-line:nth-child(2) > span {
+  animation-delay: 0.12s;
+}
+
+@keyframes lineRise {
+  from {
+    transform: translateY(110%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slowBreathe {
+  from { transform: scale(1.04); }
+  to { transform: scale(1.1); }
+}
+
+.drift-strip {
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 0.95rem 0;
+  background: var(--surface);
+}
+
+.drift-track {
+  display: flex;
+  gap: 2.2rem;
+  white-space: nowrap;
+  font-family: var(--display);
+  font-size: clamp(1.2rem, 2.2vw, 1.85rem);
+  letter-spacing: 0.04em;
+  will-change: transform;
+  color: var(--ink);
+}
+
+.drift-dot {
+  color: var(--accent);
+}
+
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(24px) scale(0.975);
+  transition: opacity 0.72s cubic-bezier(0.16, 1, 0.3, 1), transform 0.72s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.project-card .project-media {
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+
+.project-card:hover .project-media {
+  transform: scale(1.016);
+  border-color: var(--accent);
+}
+
+.gallery-grid .gallery-item {
+  will-change: transform, opacity;
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.4s ease,
+    border-color 0.3s ease,
+    box-shadow 0.4s ease;
+}
+
+.gallery-grid:hover .gallery-item {
+  opacity: 0.55;
+}
+
+.gallery-grid .gallery-item:hover {
+  opacity: 1 !important;
+  transform: scale(1.04) !important;
+  z-index: 4;
+  border-color: var(--accent);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.34);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo-wrap img,
+  .reveal-line > span {
+    animation: none;
+  }
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 /* =========================================================
