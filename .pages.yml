@@ -141,7 +141,7 @@ content:
         list: true
         collapsible:
           collapsed: true
-          summary: "{caption_pl} — {src}"
+          summary: "{tag} — {src}"
         fields:
           - name: src
             label: Zdjęcie
@@ -157,12 +157,6 @@ content:
                   label: Editorial
                 - value: casting
                   label: Casting
-          - name: caption_pl
-            label: Podpis (PL)
-            type: string
-          - name: caption_en
-            label: Podpis (EN)
-            type: string
 
       - name: about
         label: O mnie & Dane

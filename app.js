@@ -507,9 +507,9 @@ function openProjectModal(proj) {
 
 function openLightbox(item) {
   const modal = document.getElementById('lightbox-modal');
-  document.getElementById('lightbox-img').src = resolveAssetPath(item.src);
-  document.getElementById('lightbox-img').alt = pick(item, 'caption');
-  document.getElementById('lightbox-caption').textContent = pick(item, 'caption');
+  const img = document.getElementById('lightbox-img');
+  img.src = resolveAssetPath(item.src);
+  img.alt = state.data.profile.name;
   modal.hidden = false;
   document.body.style.overflow = 'hidden';
 }
