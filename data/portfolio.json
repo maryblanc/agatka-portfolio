@@ -42,17 +42,17 @@
     },
     {
       "id": "twoj-dawid",
-      "year": "2024–2026",
-      "category": "stage",
-      "title": "Twój, Dawid",
-      "role_pl": "Tancerka",
-      "role_en": "Dancer",
-      "context_pl": "Koncerty & projekty sceniczne",
-      "context_en": "Live Shows & Stage",
-      "description_pl": "Stała współpraca sceniczna i występy koncertowe z wokalistą Twój, Dawid.",
-      "description_en": "Ongoing live stage collaboration with Polish vocalist Twój, Dawid.",
-      "image": "assets/photos/stage-purple.jpg",
-      "youtube_url": ""
+      "year": "2025",
+      "category": "video",
+      "title": "Twój, Dawid — Dotknij nieba",
+      "role_pl": "Tancerka · Teledysk & Scena",
+      "role_en": "Dancer · Music Video & Live",
+      "context_pl": "My Name Is Poznań 4.0 / Kayax",
+      "context_en": "My Name Is Poznań 4.0 / Kayax",
+      "description_pl": "Teledysk do utworu „Dotknij nieba” (album My Name Is Poznań 4.0 / Kayax) oraz współpraca sceniczna z Twój, Dawid. Reżyseria: Miłosz Budzyński, choreografia: Inia Nuckowska.",
+      "description_en": "Official music video for \"Dotknij nieba\" (My Name Is Poznań 4.0 / Kayax) and live stage collaboration with Twój, Dawid. Directed by Miłosz Budzyński, choreography by Inia Nuckowska.",
+      "image": "",
+      "youtube_url": "https://youtu.be/ZKbg87mvRUM"
     }
   ],
   "studios": [
@@ -99,6 +99,7 @@
   ],
   "gallery": [
     { "src": "assets/photos/stage-bw.jpg", "tag": "stage", "caption_pl": "Scena", "caption_en": "Stage" },
+    { "src": "assets/photos/stage-purple.jpg", "tag": "stage", "caption_pl": "Scena / Live", "caption_en": "Stage / Live" },
     { "src": "assets/photos/subway-backbend.jpg", "tag": "stage", "caption_pl": "Ruch / Street", "caption_en": "Movement / Street" },
     { "src": "assets/photos/editorial-crouch.jpg", "tag": "editorial", "caption_pl": "Editorial", "caption_en": "Editorial" },
     { "src": "assets/photos/dance-smoke.jpg", "tag": "stage", "caption_pl": "Studio / Dym", "caption_en": "Studio / Smoke" },
