@@ -1360,12 +1360,12 @@ html[data-theme="mono"] .contact-v {
 
 /* Logo Sheet Comparison Modal */
 .logo-sheet-panel {
-  width: min(100%, 880px);
+  width: min(100%, 660px);
 }
 
 .logo-sheet-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
   padding: 1.4rem;
 }

@@ -5,7 +5,7 @@ const UI_STRINGS = {
     theme_vhs: '02 · VHS',
     theme_mono: '03 · B&W',
     bar_logo: 'Logo:',
-    bar_compare_logos: 'Porównaj 3 loga',
+    bar_compare_logos: 'Porównaj 2 loga',
     logo_sheet_title: 'Propozycje logo (styl NO4 / Kuba Jankowiak)',
     nav_work: 'Projekty',
     nav_studios: 'Studia',
@@ -42,7 +42,7 @@ const UI_STRINGS = {
     theme_vhs: '02 · VHS',
     theme_mono: '03 · B&W',
     bar_logo: 'Logo:',
-    bar_compare_logos: 'Compare 3 logos',
+    bar_compare_logos: 'Compare 2 logos',
     logo_sheet_title: 'Logo Proposals (NO4 / Kuba Jankowiak style)',
     nav_work: 'Work',
     nav_studios: 'Studios',
@@ -89,22 +89,9 @@ const LOGO_SPECS = [
     ],
   },
   {
-    id: 'block-ab',
-    title_pl: 'B · Block AB (Zwarty monogram)',
-    title_en: 'B · Block AB (Solid Monogram)',
-    desc_pl: 'Dwie ciężkie bryły A i B na jednej siatce plus punkt akcentowy — styl modernistycznego stempla.',
-    desc_en: 'Tight geometric A and B locked onto one Swiss grid with a crisp accent square.',
-    viewBox: '0 0 52 32',
-    shapes: [
-      { tag: 'path', fill: 'currentColor', fillRule: 'evenodd', d: 'M2 29 L11.5 3 H19.2 V29 H13.6 V23.4 H8.2 L6.2 29 Z M10 18.6 H13.6 V10.8 Z' },
-      { tag: 'path', fill: 'currentColor', fillRule: 'evenodd', d: 'M22 3 H33.4 C39 3 42 5.9 42 9.8 C42 12.6 40.3 14.5 37.6 15.1 C41 15.8 43.4 18.2 43.4 21.8 C43.4 26.3 40.1 29 33.8 29 H22 Z M27.5 7.9 V13.1 H32.6 C35 13.1 36.2 12.1 36.2 10.5 C36.2 8.9 35 7.9 32.6 7.9 Z M27.5 17.8 V24.1 H33.4 C36 24.1 37.5 22.9 37.5 21 C37.5 19.1 36 17.8 33.4 17.8 Z' },
-      { tag: 'rect', cls: 'logo-accent', x: '45.5', y: '23.5', width: '5', height: '5.5' },
-    ],
-  },
-  {
     id: 'sign-ab',
-    title_pl: 'C · A/B Sign (Znak jak NO4)',
-    title_en: 'C · A/B Sign (NO4-style Mark)',
+    title_pl: 'B · A/B Sign (Znak jak NO4)',
+    title_en: 'B · A/B Sign (NO4-style Mark)',
     desc_pl: 'Minimalistyczny typograficzny zapis A/B w ostrym narożnym kadrze — najbliżej czystej formy NO4.',
     desc_en: 'Minimal typographic A/B inside an open crop bracket — closest to classic NO4 signage.',
     viewBox: '0 0 58 32',
@@ -119,7 +106,7 @@ const LOGO_SPECS = [
 ];
 
 const VALID_THEMES = ['cinema', 'vhs', 'mono'];
-const VALID_LOGOS = ['cut-a', 'block-ab', 'sign-ab'];
+const VALID_LOGOS = ['cut-a', 'sign-ab'];
 
 function getInitialParam(name, validList, fallback) {
   const fromUrl = new URLSearchParams(window.location.search).get(name);
